@@ -1,0 +1,6 @@
+{
+ "PATCH_DESC_MAP_COMPACT": ["ساحة خردة مغطاة بالثلج. قتال سريع ومكثف.", "Awkward phrase for lots of fast paced action"],
+ "PATCH_DESC_MAP_OVERGROWN": ["منطقة ريفية روسية كبيرة مغطاة بالنبات. بدلات تمويه القناصة تؤمن غطاء جيدا.", "Ghillie suit is not scaly suit"],
+ "PATCH_PRESTIGE_RESET_WARNING2": ["للهيبة ثمن: كل ما فتحته من أسلحة وخبرة وتحديات يصفر؛ عليك الترقي لاستعادته.\n\nألقابك وشاراتك وقوائمك فقط تبقى.", "Use الهيبة consistently, not transliterated prestige"],
+ "PLATFORM_DOWNLOADDISCONNECTED": ["انقطع العميل لتحميل الملفات.", "Dropped meant disconnected, not fell"]
+}

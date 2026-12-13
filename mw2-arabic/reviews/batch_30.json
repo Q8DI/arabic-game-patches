@@ -1,0 +1,42 @@
+{
+ "SUBTITLE_INV_SIX_PURPLEBUILDING68": [
+  "^2الرقيب فولي: ^7لا تطلقوا النار! لا تطلقوا النار! رجالنا عند الساعة 1 في المبنى البني الفاتح.",
+  "check your fire = cease fire"
+ ],
+ "SUBTITLE_INV_SIX_SECUREBURGERTOWN134": [
+  "^2الرقيب فولي: ^7راميريز! خذ فريقك وسيطر على بيرغر تاون! سننقل رابتور إلى هناك! هذا الموقع انكشف!",
+  "أمن reads as security"
+ ],
+ "SUBTITLE_INV_TCO_FOURSELVES213": [
+  "^2العريف دن: ^7يا رقيب، هل قالت القيادة اذهبوا إلى الجحيم؟",
+  "Sarge is a rank, not sir"
+ ],
+ "SUBTITLE_OILRIG_NS2_CLEARSHOT1115": [
+  "^2غوست: ^7لا أجد طلقة واضحة.",
+  "shot is not تصويبة"
+ ],
+ "SUBTITLE_OILRIG_NS2_GOODSHOT123": [
+  "^2غوست: ^7سقطت المروحية. طلقة جيدة.",
+  "shot is not رمية (throw)"
+ ],
+ "SUBTITLE_INV_SIX_ONFOOT2211": [
+  "^2الرقيب فولي: ^7تنبيه، واجهنا مدرعات العدو ونتقدم مشيا، حول.",
+  "over = حول, not out"
+ ],
+ "SUBTITLE_INV_SIX_REQAIRSUPPORT27": [
+  "^2الرقيب فولي: ^7أوفرلورد هنا هنتر 2-1 نطلب دعما جويا، حول!",
+  "over = حول, not out"
+ ],
+ "SUBTITLE_INV_SIX_SITREPONRAPTOR924": [
+  "^2الرقيب فولي: ^7العريف دن، أعطني تقرير رابتور، حول.",
+  "over = حول, not out"
+ ],
+ "SUBTITLE_INV_TCO_HOWCOPY111": [
+  "^2العريف دن: ^7الرقيب فولي، هنا هنتر 2-1-دلتا - هل تسمعني، حول؟",
+  "over = حول, not out"
+ ],
+ "SUBTITLE_INV_TCO_UAVOP2114": [
+  "^2العريف دن: ^7إنه داخل ذلك المطعم غربا، حول!",
+  "over = حول, not out"
+ ]
+}

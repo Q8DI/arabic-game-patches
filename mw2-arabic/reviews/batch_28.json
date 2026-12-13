@@ -1,0 +1,18 @@
+{
+ "SUBTITLE_FAVELA_GST_ANOTHERLEGSHOT726": [
+  "^2غوست: ^7لدي طلقة واضحة أخرى للساق!",
+  "تصويبة is not a shot; wording"
+ ],
+ "SUBTITLE_FAVELA_CMT_DOINGOK510": [
+  "^2النقيب ماكتافيش: ^7رويس، تقرير الموقف، حول!",
+  "over = حول, not out"
+ ],
+ "SUBTITLE_FAVELA_RYC_NOSIGN511": [
+  "^2رويس: ^7ميليشيا كثيرة ولا أثر لروخاس هنا، حول!",
+  "over = حول, not out"
+ ],
+ "SUBTITLE_FAVESC_CMT_SURROUNDED16": [
+  "^2النقيب ماكتافيش: ^7نيكولاي! نحن أعلى الفافيلا محاصرون بالميليشيا! أحضر المروحية إلى السوق، هل تسمعني، حول!",
+  "over = حول, not out"
+ ]
+}

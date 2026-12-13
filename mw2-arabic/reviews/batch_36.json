@@ -1,0 +1,7 @@
+{
+"WEAPON_AK47_SHOTGUN": ["AK-47 ببندقية رش", "'مع رش' is cryptic; underbarrel shotgun needs the noun"],
+"WEAPON_FAL_SHOTGUN": ["FAL ببندقية رش", "'مع رش' is cryptic; underbarrel shotgun needs the noun"],
+"WEAPON_FAMAS_SHOTGUN": ["FAMAS ببندقية رش", "'مع رش' is cryptic; underbarrel shotgun needs the noun"],
+"WEAPON_FN2000_SHOTGUN": ["F2000 ببندقية رش", "'مع رش' is cryptic; underbarrel shotgun needs the noun"],
+"WEAPON_FLARE": ["نقطة ظهور تكتيكية", "Tactical insertion is a spawn point, not a landing"]
+}

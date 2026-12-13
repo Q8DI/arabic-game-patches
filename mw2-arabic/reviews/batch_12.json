@@ -1,0 +1,13 @@
+{
+"MENU_SPRINT": ["الركض", "العدو also means 'the enemy'; confusing"],
+"MENU_SPRINT_HOLD_BREATH": ["الركض/حبس النفس", "العدو also means 'the enemy'; confusing"],
+"MENU_SPRINT_STEADY_SNIPER_RIFLE": ["الركض/تثبيت القناصة", "العدو also means 'the enemy'; confusing"],
+"MENU_SP_CHANGE_OP": ["تبديل", "'غير مهمة' reads as 'not a mission'"],
+"MENU_SP_CONTINUE_TO_MULTIPLAYER": ["تابع إلى اللعب الجماعي", "'الجماعي' alone is not a mode name"],
+"MENU_SP_DESC_SPECIALOPS": ["اجمع 69 نجمة وحدك أو مع صديق في مهمات صعبة متنوعة.", "'كل النجوم 69' ungrammatical word order"],
+"MENU_SP_SP_AIRPORT": ["لا روسي", "mission name 'No Russian'; 'لا للروسية' means no to Russian"],
+"MENU_SP_SP_DC_WHITEHOUSE_DESC": ["استرجع ويسكي هوتيل.", "'استعد' reads as 'get ready'; retake needed"],
+"MENU_SP_STAT_SP_EASY_REGULAR_PROGRESSION": ["تقدم مجند وعادي:", "Regular is عادي elsewhere, not جندي"],
+"MENU_SP_FIRST_DIFFICULTY_STAR": ["أكمل العملية بصعوبة محنك أو مخضرم لتنال نجوما إضافية.", "Veteran is مخضرم in menu labels, not قدير"],
+"MENU_SP_STAT_VETERAN_PROGRESS": ["تقدم مخضرم:", "Veteran is مخضرم in menu labels, not قدير"]
+}

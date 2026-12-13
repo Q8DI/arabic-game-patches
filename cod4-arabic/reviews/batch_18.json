@@ -1,0 +1,50 @@
+{
+ "SUBTITLE_AMBUSH_MHP_HOLDON78": [
+  "^2فالتشر 1-6: ^7انتظروا، سأتولى هؤلاء.",
+  "hold on means wait, not endure"
+ ],
+ "SUBTITLE_AMBUSH_PRI_COPYTHAT25": [
+  "^2النقيب برايس: ^7علم وان سيكس. انتهى.",
+  "Out was missing"
+ ],
+ "SUBTITLE_AMBUSH_PRI_GOLOUD392": [
+  "^2النقيب برايس: ^7اشتبكوا.",
+  "go loud calque is meaningless"
+ ],
+ "SUBTITLE_AMBUSH_PRI_SMOKEEM391": [
+  "^2النقيب برايس: ^7اقتلوهم.",
+  "wrong verb for smoke them"
+ ],
+ "SUBTITLE_ARMADA_GM1_NEGID592": [
+  "^2المارينز: ^7لم نتعرف عليه يا سيدي.",
+  "negative ID calque"
+ ],
+ "SUBTITLE_ARMADA_GRG_WATCHSIX1131": [
+  "^2الرقيب غريغز: ^7انتبه لظهرك يا بطل.",
+  "Devil Dog read as a name"
+ ],
+ "SUBTITLE_ARMADA_VSQ_ALLCALLSIGNS591": [
+  "^2الملازم فاسكيز: ^7لكل الوحدات، افحصوا الجثث. نريد تأكيد هوية الأسد.",
+  "callsigns means units, not codes"
+ ],
+ "SUBTITLE_ARMADA_VSQ_MOVEOUT68": [
+  "^2الملازم فاسكيز: ^7سننطلق سيرا ونقبض على الهدف هناك. انطلقوا.",
+  "take down the package means capture target"
+ ],
+ "SUBTITLE_BLACKOUT_GAZ_OPPORTUNITY47": [
+  "^2غاز: ^7هدف سانح يا سيدي. لدينا مدرعة بي إم بي هناك.",
+  "target of opportunity calque"
+ ],
+ "SUBTITLE_BLACKOUT_KMR_NOTHINGTOWORRY4642": [
+  "^2الرقيب كامروف: ^7لا داعي للقلق. سندمر راجمات BM21 ونشق طريقا إلى مخبرك يا نقيب برايس.",
+  "BM21 are launchers, not rockets"
+ ],
+ "SUBTITLE_BLACKOUT_KMR_VALLEYBELOW331": [
+  "^2الرقيب كامروف: ^7لدى القوميين المتطرفين راجمات BM21 خلف التل. قتلت صواريخهم مئات المدنيين في الوادي.",
+  "BM21 are launchers, not rockets"
+ ],
+ "SUBTITLE_BLACKOUT_PRI_MGLOW444": [
+  "^2النقيب برايس: ^7سوب، اضرب رماة الرشاشات، أسفل عند الساعة 10!",
+  "gunners, not two machine guns"
+ ]
+}

@@ -1,0 +1,14 @@
+{
+ "ESTATE_DSM_DESTROYED_BY_DESERTION": ["تم تدمير DSM. دافع عن الهدف.", "Unmarked passive read as active verb"],
+ "ESTATE_DSM_IRONBOX": ["...كشف صندوق حديدي...", "Missing 'detected'"],
+ "EXE_AWAITINGCHALLENGE": ["بانتظار رمز التحقق...&&1", "Network challenge is not تحد"],
+ "EXE_BAD_CHALLENGE": ["لا رمز تحقق أو رمز خاطئ للعنوان.", "Network challenge is not تحد"],
+ "EXE_CONNECTINGTO": ["جار الاتصال: &&1", "Wrong preposition مع after الاتصال"],
+ "EXE_DISCONNECTEDFROMOWNLISTENSERVER": ["تم إبلاغ العميل بقطع الاتصال بخادمه.", "Unmarked passive read as active verb"],
+ "EXE_DNSFAILURE": ["فشل DNS في إيجاد خوادم أكتيفيجن. لن تتمكن من اللعب عبر الإنترنت حتى تعيد التشغيل.", "Slang أونلاين; use عبر الإنترنت"],
+ "EXE_ERR_ARB_MULTITEX_BAD_MAX": ["GL_ARB_multitexture موجود لكنه لا يسمح بتعدد الأنسجة.", "Ungrammatical عدة نسيج"],
+ "EXE_ERR_MULTITEX_BAD_MAX": ["OpenGL 1.3 multitexture موجود لكنه لا يسمح بتعدد الأنسجة.", "Ungrammatical عدة نسيج"],
+ "EXE_ERR_NOT_RECEIVED": ["تم طلب أمر لم يصل.", "Unmarked passive read as active verb"],
+ "EXE_ERR_NO_LAST_SAVE": ["يبدو أن آخر حفظ تم حذفه. حمل حفظا آخر من قائمة التحميل أو ابدأ لعبة جديدة.", "Unmarked passive read as active verb"],
+ "EXE_FAVORITEADDED": ["تمت إضافة خادم مفضل.", "Unmarked passive read as active verb"]
+}

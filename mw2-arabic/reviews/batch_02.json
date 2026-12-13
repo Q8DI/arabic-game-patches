@@ -1,0 +1,6 @@
+{
+ "CLIFFHANGER_LINE1": ["\"على الحافة\"", "Slope is wrong word for cliff"],
+ "CLIFFHANGER_MISSION_ABORT": ["النقيب ماكتافيش ألغى المهمة.", "Aborted means cancelled, not stopped"],
+ "DCBURNING_OBJ_COMMERCE": ["أمن 'وكر الغراب' التابع للعدو في الطابق الخامس.", "عش الغراب means mushroom in Arabic"],
+ "DCBURNING_OBJ_COMMERCE_DEFEND_CROW": ["دافع عن 'وكر الغراب'.", "عش الغراب means mushroom in Arabic"]
+}

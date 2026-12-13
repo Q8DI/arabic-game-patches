@@ -1,0 +1,58 @@
+{
+ "AF_CAVES_HINT_C4_SWITCH": [
+  "اضغط^3 [{+actionslot 2}] ^7للتبديل إلى مفجر سي فور.",
+  "Switch to detonator, wrong preposition"
+ ],
+ "AF_CAVES_LINE3": [
+  "'سوب' ماكتافيش",
+  "Soap spelling per glossary"
+ ],
+ "AF_CHASE_INTROSCREEN_LINE3": [
+  "'سوب' ماكتافيش",
+  "Soap spelling per glossary"
+ ],
+ "BONEYARD_INTROSCREEN_LINE_3": [
+  "النقيب سوب ماكتافيش",
+  "Soap spelling per glossary"
+ ],
+ "AF_CAVES_OBJ_BREACH": [
+  "صل إلى مركز قيادة شيبرد",
+  "Wrong imperative of reach"
+ ],
+ "AF_CAVES_OBJ_DOOR_CONTROLS": [
+  "تجاوز أدوات التحكم بالباب",
+  "Override means bypass"
+ ],
+ "AF_CHASE_FAILED_TO_PULL_KNIFE": [
+  "مقتل برايس.",
+  "Ambiguous passive verb"
+ ],
+ "AIRPORT_OBJ_COVER_TRUST": [
+  "لا تكشف غطاءك واكسب ثقة ماكاروف.",
+  "Missing waw conjunction spelling"
+ ],
+ "ARCADIA_LASER_HINT_GOLFCOURSE": [
+  "اضغط^3 [{+actionslot 4}] ^7لتحديد مدافع الدفاع الجوي للمدفعية.\nاستخدم^3 [{+attack}] ^7لتأكيد الآليات.",
+  "AA guns wrongly translated as defense guns"
+ ],
+ "ARCADIA_OBJECTIVE_BROOKMERE": [
+  "اذهب إلى 4677 طريق بروكمير",
+  "Wrong preposition, missing road"
+ ],
+ "BONEYARD_OBJ_C130": [
+  "اصعد إلى طائرة نيكولاي.",
+  "Wrong preposition"
+ ],
+ "CGAME_COMPLAINTSERVERHOST": [
+  "لا يمكن تقديم شكوى ضد مضيف الخادم",
+  "Ungrammatical passive verb"
+ ],
+ "CGAME_COMPLAINTTEAMKILLFILE": [
+  "تقديم شكوى على &&1 لقتل زميل؟",
+  "Broken noun phrase"
+ ],
+ "CLIFFHANGER_HOLD_ON_TIGHT": [
+  "تشبث بقوة.",
+  "Hold on for dear life, literal calque"
+ ]
+}

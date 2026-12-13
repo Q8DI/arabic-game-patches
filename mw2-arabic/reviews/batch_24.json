@@ -1,0 +1,42 @@
+{
+ "SUBTITLE_CLIFF_PRI_RADIOTRAFFIC181": [
+  "^2النقيب ماكتافيش: ^7ألتقط اتصالات أكثر عن القمر الصناعي. انتظر.",
+  "ألتقط من اللاسلكي is unnatural"
+ ],
+ "SUBTITLE_CLIFF_PRI_SNOWMOBILELETSGO252": [
+  "^2النقيب ماكتافيش: ^7روتش! اركب الدراجة الثلجية، هيا!",
+  "snowmobile = دراجة ثلجية, not sled"
+ ],
+ "SUBTITLE_CLIFF_PRI_SNOWMOIBLES237": [
+  "^2النقيب ماكتافيش: ^7دراجات ثلجية! اقضوا عليهم!",
+  "snowmobile = دراجة ثلجية"
+ ],
+ "SUBTITLE_CLIFF_PRI_TAKESNOWMOBILE251": [
+  "^2النقيب ماكتافيش: ^7روتش، خذ تلك الدراجة الثلجية! لنخرج من هنا!",
+  "snowmobile = دراجة ثلجية"
+ ],
+ "SUBTITLE_CONT_CMT_DIRECTHITSHELO2618": [
+  "^2سوب: ^7إصابة مباشرة للمروحية. ضربة جيدة يا روتش.",
+  "shot is not رمية (throw)"
+ ],
+ "SUBTITLE_CONT_PRI_GOODSHOT72": [
+  "^2النقيب برايس: ^7طلقة جيدة.",
+  "shot is not رمية (throw)"
+ ],
+ "SUBTITLE_CONT_PRI_AIRSUPPORT181": [
+  "^2النقيب برايس: ^7سوب، ما حال دعمنا الجوي، حول؟",
+  "over = حول, not out"
+ ],
+ "SUBTITLE_CONT_PRI_HEADNW13": [
+  "^2النقيب برايس: ^7سنتجه شمالا غربا إلى قاعدة الغواصات، حول.",
+  "over = حول, not out"
+ ],
+ "SUBTITLE_CONT_PRI_ALERTENEMIES133": [
+  "^2النقيب برايس: ^7إطلاق النار بسلاح بلا كاتم سينبه كثيرين يا روتش.",
+  "unnatural النار من سلاح"
+ ],
+ "SUBTITLE_CONT_PRI_GOLOUD155": [
+  "^2النقيب برايس: ^7كشفونا! افتحوا النار! اقضوا عليهم!",
+  "go loud calque"
+ ]
+}

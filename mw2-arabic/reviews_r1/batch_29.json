@@ -1,0 +1,30 @@
+{
+ "SUBTITLE_GULAG_CMT_STRAGGLERS85": [
+  "^2النقيب ماكتافيش: ^7فتشوا الزنازين بحثا عن متخلفين.",
+  "Wrong preposition and number: لأي متخلف"
+ ],
+ "SUBTITLE_GULAG_GST_FEEDISDEAD83": [
+  "^2غوست: ^7بث الكاميرا في الحبس الانفرادي منقطع. لا بد أن الكهرباء مقطوعة في ذلك القسم.",
+  "Solitary confinement is الحبس الانفرادي, not العزل"
+ ],
+ "SUBTITLE_GULAG_LBP1_GUNRUN63": [
+  "^2هورنت 2-1: ^72-1 جاهز لغارة المدفع الرشاش.",
+  "Gun run is a strafing run; original unclear"
+ ],
+ "SUBTITLE_INV_HQR_GOODKILLS1631": [
+  "^2أوفرلورد: ^7إصابات موفقة يا هنتر 2-1.",
+  "Good kills should be إصابات موفقة"
+ ],
+ "SUBTITLE_GULAG_PRI_DOITFAST138": [
+  "^2النقيب برايس: ^7مهما ستفعل يا سوب، افعله بسرعة!",
+  "Soap is now سوب"
+ ],
+ "SUBTITLE_GULAG_PRI_SOAP122": [
+  "^2النقيب برايس: ^7سوب؟",
+  "Soap is now سوب"
+ ],
+ "SUBTITLE_GULAG_WRM_WHOSOAP123": [
+  "^2ورم: ^7من هو سوب؟",
+  "Soap is now سوب"
+ ]
+}

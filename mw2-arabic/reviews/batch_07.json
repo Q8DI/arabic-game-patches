@@ -1,0 +1,22 @@
+{
+ "MENU_CHEATS_HOWTO": [
+  "لفتح الغش، أكمل اللعبة مرة واحدة على الأقل بأي صعوبة.",
+  "أنه is ambiguous; sentence was broken"
+ ],
+ "MENU_COMPLETED_HARDENED": [
+  "أنهيت على صعب",
+  "Missing preposition before difficulty"
+ ],
+ "MENU_COMPLETED_REGULAR": [
+  "أنهيت على عادي",
+  "Missing preposition before difficulty"
+ ],
+ "MENU_COMPLETED_VETERAN": [
+  "أنهيت على محترف",
+  "Missing preposition before difficulty"
+ ],
+ "MENU_CYCLE_ITEMS": [
+  "تبديل العناصر:",
+  "Items means العناصر, not أشياء"
+ ]
+}

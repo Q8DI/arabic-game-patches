@@ -1,0 +1,38 @@
+{
+ "SUBTITLE_CONT_PRI_THEYREALERTED43": [
+  "^2النقيب برايس: ^7لقد تنبهوا! اختبئوا في الغابة! تحركوا!",
+  "انتبهوا reads as command; should be report"
+ ],
+ "SUBTITLE_CONT_RST_CHECKFIRE191": [
+  "^2غوست: ^7أوقفوا النار! أوقفوا النار! رجالنا قادمون عند الساعة 12!",
+  "Check your fire toward friendlies means stop firing"
+ ],
+ "SUBTITLE_DCBURN_HQR_HUMVEE132": [
+  "^2أوفرلورد: ^7مفهوم. اللواء القتالي الأول أرسل مركبة LAV لتقديم النيران الكثيفة، انتهى.",
+  "Brigade Combat Team is اللواء القتالي, not فرقة اللواء"
+ ],
+ "SUBTITLE_DCBURN_LBP1_MAYDAYMAYDAY3018": [
+  "^2دايجر 2-1: ^7أصبنا! نداء استغاثة، هنا دايجر 2-1. نسقط عند المربع بابا برافو 2...",
+  "Phonetic Papa Bravo mistranslated as باب"
+ ],
+ "SUBTITLE_DCBURN_MCY_COVEROURBACKS222": [
+  "^2الرقيب فولي: ^7البقية، ازرعوا كلايمور خارج الباب إن كان معكم...علينا حماية ظهورنا!",
+  "Wrong sense/agreement of if you got 'em"
+ ],
+ "SUBTITLE_DCBURN_MCY_GETTOROOFNOW2710": [
+  "^2الرقيب فولي: ^7راميريز! تحرك! يجب أن نصل إلى السطح الآن!",
+  "Missing preposition إلى"
+ ],
+ "SUBTITLE_CONT_PRI_RASTAANDBRICKTOP194": [
+  "^2النقيب برايس: ^7سوب، التحقنا بغوست وبقية الفريق.",
+  "Soap is now سوب"
+ ],
+ "SUBTITLE_CONT_PRI_REACHEDSUB2024": [
+  "^2النقيب برايس: ^7سوب، وصلنا الغواصة!",
+  "Soap is now سوب"
+ ],
+ "SUBTITLE_CONT_PRI_UAVSHARPISH1810": [
+  "^2النقيب برايس: ^7سوب، نحتاج بريداتور أخرى!",
+  "Soap is now سوب"
+ ]
+}

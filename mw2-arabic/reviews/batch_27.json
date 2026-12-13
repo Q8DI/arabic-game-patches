@@ -1,0 +1,42 @@
+{
+ "SUBTITLE_DCWHITE_CPD_READINGTHIS175": [
+  "^2العريف دن: ^7يا رقيب، هل تقرأ هذا؟!",
+  "Sarge is a rank, not sir"
+ ],
+ "SUBTITLE_EST_GST_DANGERCLOSE37": [
+  "^2غوست: ^7جافلين، قريب جدا منا! ابتعدوا عن الطريق!",
+  "danger close calque"
+ ],
+ "SUBTITLE_EST_SNP1_FIRINGJAVELIN36": [
+  "^2آرتشر: ^7مفهوم! أطلق جافلين، قريب جدا منا!",
+  "danger close calque"
+ ],
+ "SUBTITLE_EST_SNP1_MAINROAD71": [
+  "^2آرتشر: ^7فريق القنص 1 إلى فريق الهجوم، مروحيات العدو تقترب من الشمال الغربي والجنوب الشرقي.",
+  "strike team = فريق الهجوم"
+ ],
+ "SUBTITLE_EST_SNP1_THINEMOUT163": [
+  "^2آرتشر: ^7سأحاول تقليل عددهم قبل أن يقتربوا. أنصح بالتحول لأسلحة بمناظير، حول.",
+  "thin out = reduce numbers; over = حول"
+ ],
+ "SUBTITLE_DCEMP_ISS_REQUESTFEED01": [
+  "^2مراقبة ISS: ^7Sat1 أجب. هنا مراقبة ISS. هيوستن تطلب بث كاميرا خوذتك، حول.",
+  "over = حول, not out"
+ ],
+ "SUBTITLE_EST_SHP_ALMOSTATLZ223": [
+  "^2شيبرد: ^7هنا شيبرد. قاربنا منطقة الهبوط. ما وضعكم، حول؟",
+  "over = حول, not out"
+ ],
+ "SUBTITLE_EST_SNP1_60SECONDS72": [
+  "^2آرتشر: ^760 ثانية فقط، حول.",
+  "over = حول, not out"
+ ],
+ "SUBTITLE_EST_SNP1_BOATHOUSEWEST125": [
+  "^2آرتشر: ^7أعداء يقتربون من حظيرة القوارب غربا، حول.",
+  "over = حول, not out"
+ ],
+ "SUBTITLE_EST_SNP1_DECOYS41": [
+  "^2آرتشر: ^7تنبيه، لم نرصد ماكاروف، أكرر، لم نرصده، ولم يغادر أحد البيت. ربما كانت الشاحنات طعما. حول.",
+  "over = حول, not out"
+ ]
+}

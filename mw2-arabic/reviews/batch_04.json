@@ -1,0 +1,62 @@
+{
+ "EXE_SV_INFO_MAXCLIENTS": [
+  "حد العملاء",
+  "Ungrammatical construct for max clients"
+ ],
+ "FAVELA_KILLED_RUNNER": [
+  "قتلت ذراع روخاس الأيمن. أسقطه بطلقة غير قاتلة!",
+  "Right-hand man idiom, not a hand"
+ ],
+ "FAVELA_OBJ_CATCH_RUNNER": [
+  "أسر ذراع روخاس الأيمن حيا.",
+  "Right-hand man idiom, not a hand"
+ ],
+ "FAVELA_RUNNER_GOT_AWAY": [
+  "هرب ذراع روخاس الأيمن!",
+  "Right-hand man idiom; verb gender"
+ ],
+ "FAVELA_OBJ_REACH_TOP": [
+  "قاتل حتى قمة الحي الفقير وأسر روخاس.",
+  "Fight to the top, not storm the peak"
+ ],
+ "GAME_GC_COMEHERE": [
+  "تعالوا.",
+  "Squad order must be plural"
+ ],
+ "GAME_GC_COVERME": [
+  "غطوني.",
+  "غطني means cover with a blanket; squad plural"
+ ],
+ "GAME_GC_GUARDLOCATION": [
+  "احرسوا الموقع.",
+  "Squad order must be plural"
+ ],
+ "GAME_GC_HOLDTHISPOSITION": [
+  "ثبتوا هنا.",
+  "Squad order must be plural"
+ ],
+ "GAME_GC_HOLDYOURPOSITION": [
+  "ثبتوا في مكانكم.",
+  "Squad order must be plural"
+ ],
+ "GAME_GC_REPORT": [
+  "أبلغوا.",
+  "Squad order must be plural"
+ ],
+ "GAME_GC_SEARCHDESTROY": [
+  "ابحثوا ودمروا.",
+  "Squad order must be plural"
+ ],
+ "GAME_GET_TO_COVER": [
+  "أنت مصاب. اتجه إلى ساتر!",
+  "Cover is not hiding"
+ ],
+ "GAME_NOSPECTATORCALLVOTE": [
+  "لا يحق للمشاهد الدعوة لتصويت.",
+  "Spectator term must match مشاهد"
+ ],
+ "GAME_NOSPECTATORVOTE": [
+  "لا يحق للمشاهد التصويت.",
+  "Spectator term must match مشاهد"
+ ]
+}

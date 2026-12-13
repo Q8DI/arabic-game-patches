@@ -1,0 +1,74 @@
+{
+ "SUBTITLE_ARCADIA_STR_INVALIDTARGET62": [
+  "^2مدفعي سترايكر: ^7سلبي، هذا هدف غير صالح، حول.",
+  "over = حول, not out"
+ ],
+ "SUBTITLE_ARCADIA_STR_LASETARGET21": [
+  "^2مدفعي سترايكر: ^7لكل وحدات هنتر، هنا بادجر واحد. حددوا الهدف، حول.",
+  "over = حول, not out"
+ ],
+ "SUBTITLE_ARCADIA_STR_PAINTTARGET23": [
+  "^2مدفعي سترايكر: ^7لكل فرق هنتر، هنا بادجر واحد. حددوا الهدف، حول.",
+  "over = حول, not out"
+ ],
+ "SUBTITLE_ARCADIA_STR_STANDINGBY22": [
+  "^2مدفعي سترايكر: ^7لكل وحدات هنتر، هنا بادجر واحد. جاهزون لضرب أهدافكم، حول.",
+  "over = حول, not out"
+ ],
+ "SUBTITLE_ARCADIA_STR_UHNEGATIVE51": [
+  "^2مدفعي سترايكر: ^7آه، سلبي، الهدف خارج المدى، حول.",
+  "over = حول, not out"
+ ],
+ "SUBTITLE_ARCADIA_STR_RPGFIRE91": [
+  "^2مدفعي سترايكر: ^7هنتر 2-1، هنا بادجر واحد! نظام الدفاع لا يتحمل كثافة نيران RPG، نريد فريقكم أن يقللها، مفهوم، حول؟",
+  "over = حول, not out"
+ ],
+ "SUBTITLE_CLIFF_HP1_STATUS259": [
+  "^2طيار المروحية: ^7برافو سيكس، وقودنا يقارب النفاد. ما وضعكم، حول؟",
+  "over = حول, not out"
+ ],
+ "SUBTITLE_CLIFF_PRI_ENROUTE253": [
+  "^2النقيب ماكتافيش: ^7كيلو سيكس-ون، نقطة الإخلاء الرئيسية مكشوفة! نتجه إلى الاحتياطية بمركبة معادية! قابلونا هناك! حول!",
+  "over = حول; enemy transport wording"
+ ],
+ "SUBTITLE_BYARD_MKV_CUTSBOTHWAYS48": [
+  "^1ماكاروف: ^7برايس، ستجد يوما أنه سلاح ذو حدين.",
+  "cuts both ways calque"
+ ],
+ "SUBTITLE_BYARD_NKL_UNSAFETOLAND61": [
+  "^2نيكولاي: ^7برايس، أقترب من المقبرة. أرى أن الوضع ليس تحت السيطرة. الهبوط خطير جدا. يشبه أفغانستان أيام السوفييت!",
+  "wrong word form: خطير"
+ ],
+ "SUBTITLE_BYARD_PRI_HANGON111": [
+  "^2النقيب برايس: ^7تمسك!",
+  "hang on = hold tight, not pull yourself together"
+ ],
+ "SUBTITLE_BYARD_PRI_HOLDON112": [
+  "^2النقيب برايس: ^7تمسك!",
+  "hold on = hold tight"
+ ],
+ "SUBTITLE_CLIFF_PRI_HANGON22513": [
+  "^2النقيب ماكتافيش: ^7تمسك!",
+  "hang on = hold tight"
+ ],
+ "SUBTITLE_CLIFF_PRI_HOLDON16": [
+  "^2النقيب ماكتافيش: ^7تمسك! لا تفلت!",
+  "hold on = hold tight"
+ ],
+ "SUBTITLE_CLIFF_PRI_GONNAMAKEIT2511": [
+  "^2النقيب ماكتافيش: ^7سننجح! تمسكوا!",
+  "hang on = hold tight"
+ ],
+ "SUBTITLE_CLIFF_PRI_ALMOSTTHERE2510": [
+  "^2النقيب ماكتافيش: ^7كيلو سيكس-ون، نتعرض لنيران كثيفة لكننا قاربنا الوصول! انتظروا!",
+  "standby = wait"
+ ],
+ "SUBTITLE_CLIFF_PRI_COMPROMISED221": [
+  "^2النقيب ماكتافيش: ^7روتش، انكشف أمري! ابق خفيا ولا تطلق النار.",
+  "hold your fire = do not fire"
+ ],
+ "SUBTITLE_CLIFF_PRI_KILLFIRM_PLYR71": [
+  "^2النقيب ماكتافيش: ^7طلقة جيدة.",
+  "nice shot, not تصويبة"
+ ]
+}

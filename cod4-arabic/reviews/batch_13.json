@@ -1,0 +1,6 @@
+{
+ "MENU_VIDEO_MODE": ["وضع العرض", "mode was missing"],
+ "MESSAGEBOX_IT_APPEARS_THAT_CALL": ["يبدو أن Call of Duty لم تغلق بشكل صحيح آخر مرة. هل تريد تشغيل اللعبة في الوضع الآمن؟ يوصى به لمعظم المستخدمين. سيغير إعدادات النظام لا التحكم.", "controls means input controls, not restrictions"],
+ "MESSAGEBOX_THE_RECOMMENDED_SETTINGS": ["تم تحديث الإعدادات الموصى بها منذ آخر تشغيل للعبة. هل تريد ضبط اللعبة تلقائيا بالإعدادات الجديدة؟ يوصى بذلك لمعظم المستخدمين. سيغير إعدادات النظام لا التحكم.", "controls means input controls, not restrictions"],
+ "MESSAGEBOX_YOUR_COMPUTER_APPEARS": ["يبدو أن جهازك تغير منذ آخر تشغيل للعبة. هل تريد ضبط اللعبة تلقائيا لجهازك الجديد؟ يوصى بذلك لمعظم المستخدمين. سيغير إعدادات النظام لا التحكم.", "controls means input controls, not restrictions"]
+}

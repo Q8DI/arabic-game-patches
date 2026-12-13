@@ -1,0 +1,58 @@
+{
+ "SUBTITLE_AC130_PRI_CHECKYOURFIRE661": [
+  "^2النقيب برايس: ^7وايلدفاير، كان ذلك قريبا جدا! لا تطلقوا النار!",
+  "\"check your fire\" means stop firing"
+ ],
+ "SUBTITLE_AC130_PRI_CONFIRMYOUSEE25": [
+  "^2النقيب برايس: ^7وايلدفاير، نضع علامة على المركبات! أكدوا أنكم ترون المنارات!",
+  "reads as \"we know\""
+ ],
+ "SUBTITLE_AC130_PRI_FIREALLSIDES66": [
+  "^2النقيب برايس: ^7وايلدفاير، وصلنا منطقة الإنزال لكن النار تأتينا من كل جانب! نطلب دعما ناريا حولها، الخطر وشيك!",
+  "calque of \"danger close\""
+ ],
+ "SUBTITLE_AC130_TVO_WESEEIT16": [
+  "^2مشغل AC-130: ^7نراه، ابدأ التوقيت.",
+  "calque of \"start the clock\""
+ ],
+ "SUBTITLE_AC130_TVO_DIRECTSECONDARY1161": [
+  "^2مشغل AC-130: ^7انفجار ثان مباشر.",
+  "secondary means secondary explosion"
+ ],
+ "SUBTITLE_AC130_TVO_DIRECTSECONDARY2162": [
+  "^2مشغل AC-130: ^7انفجار ثان.",
+  "secondary means secondary explosion"
+ ],
+ "SUBTITLE_AIRLIFT_HQR_2CLICKSWEST33": [
+  "^2القيادة: ^7أوتلو، هنا القيادة، أنزلوا نصف الجنود هنا وخذوا الباقي كيلومترين غربا. نريد إخلاء فريق متقدم محاصر في المدينة.",
+  "chalk means troops, not cargo"
+ ],
+ "SUBTITLE_AIRLIFT_HQR_SITUATION81": [
+  "^2القيادة: ^7أوتلو، لدينا مشكلة هنا، حول.",
+  "calque of \"situation\""
+ ],
+ "SUBTITLE_AIRLIFT_MHP_LEADTHEWAY86": [
+  "^2أوتلو 2-5: ^7ديدلي هنا أوتلو. الأسد يملك سلاحا نوويا. ننسحب. سر أمامنا.",
+  "reads as \"we advanced\""
+ ],
+ "SUBTITLE_AIRLIFT_VSQ_ESCORTBACK423": [
+  "^2الملازم فاسكيز: ^7سنهبط ثم نشق طريقنا إلى موقعهم. بعد الوصول إليهم نرافقهم إلى السي نايت!",
+  "reads as close combat"
+ ],
+ "SUBTITLE_AIRLIFT_VSQ_MOVEOUT64": [
+  "^2الملازم فاسكيز: ^7لم يبق غيرنا يا نقيب. لننطلق قبل أن يعيدوا تجمعهم.",
+  "\"we're it\" means only us"
+ ],
+ "SUBTITLE_AIRLIFT_VSQ_WEREIT641": [
+  "^2الملازم فاسكيز: ^7لم يبق غيرنا يا نقيب! لننطلق قبل أن يعيدوا تجمعهم!",
+  "\"we're it\" means only us"
+ ],
+ "SUBTITLE_AIRPLANE_GAZ_NEEDVIPALIVE721": [
+  "^2روميو 1-1: ^7انتبهوا لنيرانكم هنا. نريد الرجل حيا!",
+  "VIP reads as \"personality\""
+ ],
+ "SUBTITLE_AMBUSH_MHP_CHECKYOURFIRE56": [
+  "^2فالتشر 1-6: ^7لا تطلقوا النار. يجب أخذ هذا الرجل حيا.",
+  "\"check your fire\" means stop firing"
+ ]
+}

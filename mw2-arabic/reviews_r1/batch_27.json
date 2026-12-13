@@ -1,0 +1,26 @@
+{
+ "SUBTITLE_DCEMP_FLY_WARAINTOVER212": [
+  "^2الرقيب فولي: ^7الحرب لم تنته أيها العريف...كل ما فعلناه أننا ساوينا الكفتين.",
+  "Level the playing field is not تعادلنا"
+ ],
+ "SUBTITLE_DCEMP_ISS_THEREITIS04": [
+  "^2مراقبة ISS: ^7ها هو، استلمنا بثك يا Sat1. هيوستن أجيبوا، هل تستلمون؟",
+  "Houston is a station, not female; wrong agreement"
+ ],
+ "SUBTITLE_DCEMP_ISS_THEYWANTYOU02": [
+  "^2مراقبة ISS: ^7آه... يريدونك أن تنظر نحو الجانب المظلم من الأرض. سيظهر من الأفق على بعد 15 درجة شرق الألواح الشمسية اليمنى.",
+  "Plural noun needs feminine adjective اليمنى"
+ ],
+ "SUBTITLE_EST_SCR_FRONTLAWN94": [
+  "^2سكاركرو: ^7يجب تغطية المرج الأمامي!",
+  "Lawn is مرج/حديقة, not عشب"
+ ],
+ "SUBTITLE_EST_MCT_SPLITUP304": [
+  "^2سوب: ^7برايس! يجب أن نفترق وإلا متنا!",
+  "Soap is now سوب"
+ ],
+ "SUBTITLE_EST_PRI_GETTINGCLOSER620": [
+  "^2النقيب برايس: ^7سوب، غطني. سأقتل ذلك الرجل وأستخدم راديوه للتنصت على اتصالاتهم.",
+  "Soap is now سوب"
+ ]
+}

@@ -1,0 +1,10 @@
+{
+ "EXE_MIGRATIONABORTED": ["تم إيقاف نقل المضيف. لا مضيف مناسب.", "Unmarked passive read as active verb"],
+ "EXE_NOSAVEGAMES": ["(لا ملفات حفظ)", "Unnatural phrase for no savegames"],
+ "EXE_PLAYERKICKED": ["تم طرد اللاعب.", "Unmarked passive read as active verb"],
+ "FAVELA_INTROSCREEN_LINE_1": ["\"الإطاحة\"", "Takedown is not السقوط (fall)"],
+ "GAME_COMPLAINTFILEDAGAINST": ["تم تقديم شكوى ضدك. (&&1 حتى الطرد)", "Unmarked passive read as active verb"],
+ "GAME_DROPPEDFORINACTIVITY": ["تم طردك من الخادم لعدم النشاط.", "Unmarked passive read as active verb"],
+ "GAME_INACTIVEDROPWARNING": ["تحذير: سيتم طردك قريبا لعدم النشاط.", "Unmarked passive read as active verb"],
+ "GAME_OBJECTIVESUPDATED": ["تم تحديث الأهداف.", "Wrong verb: تحدثت means spoke"]
+}

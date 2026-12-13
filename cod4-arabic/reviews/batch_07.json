@@ -1,0 +1,8 @@
+{
+ "LAUNCHFACILITY_A_INTROSCREEN_LINE_1": ["'مجازفة'", "'All In' is a gamble, not 'everything'."],
+ "MENU_ALLOW_FG42S": ["FG42 مسموح:  ", "Ungrammatical, missing preposition."],
+ "MENU_ALLOW_PANZERFAUSTS": ["بانزرفاوست مسموح:  ", "Ungrammatical, missing preposition."],
+ "MENU_ACCURACY_GLOBAL_CAP": ["الدقة :: عالمي", "Global means worldwide, as elsewhere."],
+ "LAUNCHFACILITY_A_INTROSCREEN_LINE_5": ["فوج SAS رقم 22", "SAS was dropped; match other mission."],
+ "LAUNCHFACILITY_B_INTROSCREEN_LINE_5": ["فوج SAS رقم 22", "SAS was dropped; match other mission."]
+}

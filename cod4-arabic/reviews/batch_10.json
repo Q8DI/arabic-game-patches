@@ -1,0 +1,13 @@
+{
+ "MENU_LOAD_SELECTED_GAME": ["تحميل اللعبة؟", "noun missing after load selected"],
+ "MENU_LOWER_DIFFICULTY_2_1": ["صعوبتك الحالية صعب. هل تريد خفضها إلى عادي؟", "match menu name of Hardened"],
+ "MENU_LOWER_DIFFICULTY_3_2": ["صعوبتك الحالية مخضرم. هل تريد خفضها إلى صعب؟", "match menu names of difficulties"],
+ "MENU_MAP_NAME": ["الخريطة", "transliterated map name"],
+ "MENU_MISSION_01_LOCATION": ["قرب موسكو، السوفيت - 1941", "USSR left in English"],
+ "MENU_MISSION_03_LOCATION": ["ستالينغراد، السوفيت - 1942", "USSR left in English"],
+ "MENU_MISSION_04_LOCATION": ["ستالينغراد، السوفيت - 1943", "USSR left in English"],
+ "MENU_MISSION_03_LEVEL_02_DESC": ["تسلل عبر خط الأنابيب واسترد ساحة القطارات.", "retake read as get ready"],
+ "MENU_MISSION_04_LEVEL_01_DESC": ["استرد مجموعة بنايات سكنية في المدينة، ثم ادعم هجوما على مستودع إمداد العدو.", "retake read as get ready"],
+ "MENU_MISSION_04_LEVEL_03_TITLE": ["الرفيق القناص", "means Comrade Sniper, not comrade as adjective"],
+ "MENU_MISSION_07_LEVEL_01_DESC": ["حدد المدافع الساحلية ودمرها وأمن تحصينات العدو.", "bunkers are not trenches"]
+}

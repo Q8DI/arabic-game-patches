@@ -1,0 +1,10 @@
+{
+ "MENU_DYNAMIC_LIGHTS": ["إضاءة متغيرة", "Wrong word: حيوية means lively, not dynamic"],
+ "MENU_FORWARD": ["تقدم", "Control label pairs with تراجع (Backpedal)"],
+ "MENU_FREE_FOR_ALL": ["الكل ضد الكل", "Standard game mode name, not calque"],
+ "MENU_GAMESKILL_EASY": ["للاعبين الجدد في ألعاب التصويب.", "Wrong preposition على after الجدد"],
+ "MENU_GAMESKILL_NORMAL": ["سيتم اختبار قدراتك القتالية.", "Unmarked passive read as active verb"],
+ "MENU_GAME_EXPERIENCE_MAY_CHANGE": ["التفاعل عبر الإنترنت غير مصنف من ESRB.", "Slang أونلاين; use عبر الإنترنت"],
+ "MENU_GENERAL_TEXTURES": ["الأنسجة العامة", "Textures plural, adjective agreement"],
+ "MENU_GRACE_PERIOD": ["مهلة السماح (ثوان):  ", "Colloquial ثواني; correct plural ثوان"]
+}

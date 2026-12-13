@@ -1,0 +1,20 @@
+{
+ "MENU_REGULAR_DESC_3": ["للاعبين الجدد في", "Wrong preposition على after الجدد"],
+ "MENU_RESELECT_SAVE_DEVICE": ["أعد اختيار جهاز الحفظ", "Missing 'Re-' meaning of Re-Select"],
+ "MENU_RESETCUSTOMCLASSES": ["تم تصفير رتبتك وما فتحته.", "Unmarked passive read as active verb"],
+ "MENU_SAVE_ERROR_MP": ["لن يتم حفظ التقدم", "Unmarked passive read as active verb"],
+ "MENU_SEARCHINGFORGAMES_100MS": ["بحث عن ألعاب - بينغ 100ms", "Ungrammatical 'بحث ألعاب'"],
+ "MENU_SEARCHINGFORGAMES_150MS": ["بحث عن ألعاب - بينغ 150ms", "Ungrammatical 'بحث ألعاب'"],
+ "MENU_SEARCHINGFORGAMES_200MS": ["بحث عن ألعاب - بينغ 200ms", "Ungrammatical 'بحث ألعاب'"],
+ "MENU_SEARCHINGFORGAMES_250MS": ["بحث عن ألعاب - بينغ 250ms", "Ungrammatical 'بحث ألعاب'"],
+ "MENU_SEARCHINGFORGAMES_300MS": ["بحث عن ألعاب - بينغ 300ms", "Ungrammatical 'بحث ألعاب'"],
+ "MENU_SEARCHINGFORGAMES_350MS": ["بحث عن ألعاب - بينغ 350ms", "Ungrammatical 'بحث ألعاب'"],
+ "MENU_SEARCHINGFORGAMES_50MS": ["بحث عن ألعاب - بينغ 50ms", "Ungrammatical 'بحث ألعاب'"],
+ "MENU_SEARCHRESULTCOUNT": ["وجدنا &&1 ألعاب محتملة", "Unmarked passive read as active verb"],
+ "MENU_SETTINGS_RESET": ["تم تصفير إعدادات التحكم.", "Unmarked passive read as active verb"],
+ "MENU_SETTINGS_WILL_BE_APPLIED_NEXT_TIME": ["سيتم تطبيق الإعدادات لاحقا", "Unmarked passive read as active verb"],
+ "MENU_SETTINGS_WILL_BE_REAPPLIED": ["سيتم تطبيق الإعدادات", "Unmarked passive read as active verb"],
+ "MENU_SKILLED_DESC": ["قدراتك القتالية", "Active ستختبر wrong; passive needed"],
+ "MENU_SKILLED_DESC_2": ["سيتم اختبارها.", "Unmarked passive read as active verb"],
+ "MENU_SMGS_CAPS": ["رشاشات صغيرة", "Duplicate of light machine guns wording"]
+}

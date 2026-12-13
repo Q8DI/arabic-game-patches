@@ -1,0 +1,5 @@
+{
+"WEAPON_SCAR_REFLEX_SHOTGUN": ["SCAR-H نقطة حمراء وبندقية رش", "'مع رش' is cryptic; underbarrel shotgun needs the noun"],
+"WEAPON_SCAR_SHOTGUN": ["SCAR-H ببندقية رش", "'مع رش' is cryptic; underbarrel shotgun needs the noun"],
+"WEAPON_TAVOR_SHOTGUN": ["TAR-21 ببندقية رش", "'مع رش' is cryptic; underbarrel shotgun needs the noun"]
+}

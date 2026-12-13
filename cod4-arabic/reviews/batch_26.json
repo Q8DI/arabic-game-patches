@@ -1,0 +1,17 @@
+{
+ "SUBTITLE_VASSAULT_RHP_REFUELING37": ["^2طيار هافوك: ^7لا، نتزود بالوقود الآن. ترقبوا.", "Calque of radio 'negative'."],
+ "SUBTITLE_VILLAGEDEF_SAS1_NEGATIVEWAIT17": ["^2باركر: ^7لا. انتظر - يا إلهي! هاريس اخرججج -", "Calque of radio 'negative'."],
+ "SUBTITLE_VILLAGEDEF_FPP_AIRSTRIKE610": ["^2طيار هارير: ^7مفهوم، قادمون للهجوم.", "Calque of 'coming in hot'."],
+ "SUBTITLE_VILLAGEDEF_GAZ_CHECKCOMPASS473": ["^2غاز: ^7المفجرات في الطابق الثاني من الحانة! انظر إلى بوصلتك وتحرك! سنحاول صدهم!", "Missing preposition."],
+ "SUBTITLE_VILLAGEDEF_GAZ_GETTOLZGO732": ["^2غاز: ^7إلى منطقة الهبوط! هيا!", "Landing zone was lost."],
+ "SUBTITLE_VILLAGEDEF_GAZ_GONNAGETLEFT687": ["^2غاز: ^7سيتركوننا! علينا بلوغ منطقة الهبوط!", "Left behind, not late."],
+ "SUBTITLE_VILLAGEDEF_GAZ_NEXTPHASELINE472": ["^2غاز: ^7سوب! ننسحب إلى خط المرحلة التالية! هيا! هيا! سنتركك!", "Left behind, not late."],
+ "SUBTITLE_VILLAGEDEF_HP2_COMINHOME717": ["^2طيار سي نايت: ^7يا قاعدة هنا غريفون 2-7. معنا الفريق وعائدون. انتهى.", "Baseplate spelled as elsewhere."],
+ "SUBTITLE_VILLAGEDEF_SAS2_IVEGOTHIM54": ["^2SAS: ^7هو في مرماي. سأطلق!", "Was a command; it is a report."],
+ "SUBTITLE_VILLAGEDEF_SAS2_FIRINGJAVELIN126": ["^2SAS: ^7بسرور يا سيدي. سأطلق الجافلين.", "Read as a command."],
+ "SUBTITLE_VILLAGEDEF_SAS2_RV124": ["^2SAS: ^7سيدي، إيفان يجلب عربة تخييم...", "Calque of recreational vehicle."],
+ "VICTORYQUOTE_A_HERO_IS_NO_BRAVER_THAN": ["\"البطل ليس أشجع من الرجل العادي، لكنه يظل شجاعا خمس دقائق أطول.\" - رالف والدو إمرسون", "Verb read as 'encourages'."],
+ "SUBTITLE_VILLAGEDEF_GAZ_JAVELINHURRY634": ["^2غاز: ^7دمرها بالجافلين! أسرع!", "Targets are tanks; player is one."],
+ "SUBTITLE_VILLAGEDEF_PRI_DEFENSIVELINE44": ["^2النقيب برايس: ^7وسنشغلهم من خط الدفاع التالي. تحركوا جميعا.", "Number agreement."],
+ "VICTORYQUOTE_LIVE_AS_BRAVE_MEN_AND": ["\"عيشوا شجعانا، وإن عاكس الحظ فواجهوا ضرباته بقلوب شجاعة.\" - شيشرون", "Not a word."]
+}

@@ -1,0 +1,12 @@
+{
+ "WEAPON_KRISS_ROF": ["Vector إطلاق سريع", "رمي means throwing; firing is إطلاق"],
+ "WEAPON_M16_ROF": ["M16A4 إطلاق سريع", "رمي means throwing; firing is إطلاق"],
+ "WEAPON_M4_CARBINE_ROF": ["M4A1 إطلاق سريع", "رمي means throwing; firing is إطلاق"],
+ "WEAPON_MG4_ROF": ["MG4 إطلاق سريع", "رمي means throwing; firing is إطلاق"],
+ "WEAPON_MP5K_ROF": ["MP5K إطلاق سريع", "رمي means throwing; firing is إطلاق"],
+ "WEAPON_P90_ROF": ["P90 إطلاق سريع", "رمي means throwing; firing is إطلاق"],
+ "WEAPON_ICE_AXE": ["معول جليد", "ice picks are معاول, not axes"],
+ "WEAPON_JAVELIN_LOCKAIR": ["Javelin تثبيت", "lock-on is تثبيت الهدف, not door lock"],
+ "WEAPON_LOCKON_REQUIRED": ["التثبيت مطلوب", "lock-on is تثبيت, not door lock"],
+ "WEAPON_MASADA_SILENCER_OFF": ["ACR كاتم مع مستشعر نبض", "weapon name ACR was dropped"]
+}

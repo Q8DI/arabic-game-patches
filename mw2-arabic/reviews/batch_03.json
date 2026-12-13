@@ -1,0 +1,22 @@
+{
+ "ESTATE_DSM_DESTROYED_BY_PLAYER": [
+  "انتبه أين تطلق النار! دمرت DSM.",
+  "Watch your fire calque; نارك is odd"
+ ],
+ "EXE_AUTODL_CLIENTDISABLED": [
+  "تعذر تنزيل &&1 لأن التنزيل التلقائي معطل لديك.\n\nاحصل على الملف من مكان آخر قبل الاتصال بهذا الخادم، أو فعل التنزيل التلقائي في الإعدادات.",
+  "Dialect word عندك; use لديك"
+ ],
+ "EXE_ERR_BAD_WINDOWS_VER": [
+  "إصدار ويندوز لديك لا يدعم Modern Warfare 2.",
+  "Dialect word عندك; use لديك"
+ ],
+ "EXE_CONFIGSTRINGMISMATCH": [
+  "ملف المرحلة يختلف عن الخادم! إيقاف الاتصال",
+  "Aborting is a status, not a command"
+ ],
+ "EXE_ERR_GET_NEWEST_DRIVERS": [
+  "ثبت أحدث تعريفات بطاقة الشاشة بعد حذف القديمة. إن كانت لديك أحدث التعريفات، فاحذفها كليا ثم أعد تثبيتها، فهذا يحل أغلب المشاكل. إن لم تعمل اللعبة فقد لا تملك بطاقتك الميزات الدنيا المطلوبة. راجع ملف readme لمعرفة البطاقات المدعومة.",
+  "Readme is not الملف التعريفي; latest-drivers sentence unclear"
+ ]
+}

@@ -1,0 +1,10 @@
+{
+ "MENU_SPECULAR_MAP_RESOLUTION": ["دقة خريطة لمعان", "Same term as the specular map line"],
+ "MENU_SPLIT_SCREEN_SETUP": ["إعداد تقسيم الشاشة", "Proper phrase for split screen setup"],
+ "MENU_SP_ACT_III_CAPS": ["فصل 3", "Consistent with Act I/II wording"],
+ "MENU_SP_DESC_SINGLEPLAYER": ["أكمل القصة من حيث انتهت واستمتع بتجربة اللعب الفردي", "Wrong verb: raise the experience; should be continue"],
+ "MENU_SP_INVITE_FRIEND_PC_CPU": ["يجب أن يدعو اللاعب صاحب أسرع معالج.", "Ungrammatical; should say must invite"],
+ "MENU_SP_NEW_BESTTIME": ["أفضل وقت جديد!", "New best time, not record number"],
+ "MENU_SP_NOT_SIGNED_IN": ["غير مسجل", "Signed in means signed in to account"],
+ "MENU_SP_SP_ESTATE": ["أمور عالقة", "Loose ends idiom mistranslated as plain endings"]
+}

@@ -1,0 +1,38 @@
+{
+ "SUBTITLE_DCBURN_MCY_SCANFORTARGETS223": [
+  "^2الرقيب فولي: ^7راميريز، ابحث عن أهداف جنوب نصب واشنطن!",
+  "Scan for targets is ابحث عن أهداف, not امسح الأهداف"
+ ],
+ "SUBTITLE_DCBURN_MCY_SNIPERRIFLE221": [
+  "^2الرقيب فولي: ^7راميريز، إلى بندقية القنص! ابحث عن أهداف جنوب نصب واشنطن!",
+  "Scan for targets is ابحث عن أهداف"
+ ],
+ "SUBTITLE_DCBURN_MCY_SECCROWSNEST212": [
+  "^2الرقيب فولي: ^7أوفرلورد هنا هنتر 2-1. أمنا برج المراقبة المعادي في الركن الجنوبي الغربي.",
+  "عش الغراب means mushroom; crow's nest is برج المراقبة"
+ ],
+ "SUBTITLE_DCBURN_MCY_VISCROWSNEST211": [
+  "^2الرقيب فولي: ^7لكل وحدات هنتر، أرى برج المراقبة المعادي في الركن الجنوبي الغربي. تقدموا وطهروه.",
+  "عش الغراب means mushroom; crow's nest is برج المراقبة"
+ ],
+ "SUBTITLE_DCBURN_MCY_SITTINGDUCKS147": [
+  "^2الرقيب فولي: ^7تقدموا! نحن أهداف سهلة هنا!",
+  "Push is تقدموا; اضغطوا wrong sense"
+ ],
+ "SUBTITLE_DCEMP_CPD_ARETHEYFRIENDLY125": [
+  "^2العريف دن: ^7هل هم حلفاء؟",
+  "Military friendly means ally, not friends"
+ ],
+ "SUBTITLE_DCEMP_FLY_CUTCHATTER1317": [
+  "^2الرقيب فولي: ^7كفى ثرثرة. راميريز، تول المقدمة.",
+  "Take point is تول المقدمة"
+ ],
+ "SUBTITLE_DCEMP_FLY_REGROUP52": [
+  "^2الرقيب فولي: ^7حسنا. علينا الالتحاق بمن بقي هناك. العريف دن، تول المقدمة.",
+  "Take point is تول المقدمة"
+ ],
+ "SUBTITLE_DCEMP_FLY_EMPBLAST45": [
+  "^2الرقيب فولي: ^7يبدو أن المناظير معطلة...والاتصالات أيضا. لا مصباح شارع مضاء على مدى عدة شوارع.",
+  "Odd phrase على مدى أحياء; blocks means streets"
+ ]
+}

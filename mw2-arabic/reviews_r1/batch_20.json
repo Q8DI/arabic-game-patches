@@ -1,0 +1,86 @@
+{
+ "SUBTITLE_11": [
+  "^2سوب: ^7معنا رشاش جيد واحد وعندهم ألف. لا ندري حتى إن كانت معلومات ماكاروف صحيحة. برايس؟",
+  "Soap is now سوب"
+ ],
+ "SUBTITLE_26": [
+  "^2غوست: ^7ينضم إلينا اليوم رجل جديد تخرج للتو من الاختيار. اسمه سوب.",
+  "Soap is now سوب"
+ ],
+ "SUBTITLE_29": [
+  "^2النقيب برايس: ^7حقا... أي اسم هذا سوب؟ كيف نجح مغفل مثلك في الاختيار؟",
+  "Soap is now سوب"
+ ],
+ "SUBTITLE_AFCAVES_PRI_AVOIDBEINGSPOTTED613": [
+  "^2برايس: ^7سوب، تلك المنطقة مليئة بالأعداء. التزم اليسار.",
+  "Soap is now سوب"
+ ],
+ "SUBTITLE_AFCAVES_PRI_BREACHTHEDOOR1317": [
+  "^2برايس: ^7سوب! علينا التحرك الآن! اقتحم الباب!",
+  "Soap is now سوب"
+ ],
+ "SUBTITLE_AFCAVES_PRI_BRINGUP119": [
+  "^2برايس: ^7ارفع درع الشغب يا سوب!",
+  "Soap is now سوب"
+ ],
+ "SUBTITLE_AFCAVES_PRI_CROUCHDOWN117": [
+  "^2برايس: ^7انحن بذلك الدرع يا سوب! سأتولى الرماة.",
+  "Soap is now سوب"
+ ],
+ "SUBTITLE_AFCAVES_PRI_DOOROPEN141": [
+  "^2برايس: ^7سوب! افتح ذلك الباب هناك! اضرب اللوحة!",
+  "Soap is now سوب"
+ ],
+ "SUBTITLE_AFCAVES_PRI_DOWNHERE52": [
+  "^2برايس: ^7سوب! هنا بالأسفل، هيا!",
+  "Soap is now سوب"
+ ],
+ "SUBTITLE_AFCAVES_PRI_FALLBACK196": [
+  "^2برايس: ^7سوب! قذائف قادمة! تراجع، تراجع!",
+  "Soap is now سوب"
+ ],
+ "SUBTITLE_AFCAVES_PRI_FALLBACK196_2": [
+  "^2برايس: ^7سوب! قذائف قادمة! انبطح! انبطح!",
+  "Soap is now سوب"
+ ],
+ "SUBTITLE_AFCAVES_PRI_FINDTHEBODIES59": [
+  "^2برايس: ^7سوب، سيجدون الجثث! علينا إسقاطهم!",
+  "Soap is now سوب"
+ ],
+ "SUBTITLE_AFCAVES_PRI_FOLLOWMELETSGO162": [
+  "^2برايس: ^7سوب! اتبعني! هيا بنا!",
+  "Soap is now سوب"
+ ],
+ "SUBTITLE_AFCAVES_PRI_FOUNDBODIES56": [
+  "^2برايس: ^7سوب، المجموعة الثانية وجدت الجثث! أسقطهم قبل أن يبلغوا!",
+  "Soap is now سوب"
+ ],
+ "SUBTITLE_AFCAVES_PRI_GETBACKHERE612": [
+  "^2برايس: ^7سوب، أين أنت؟ عد إلى هنا!",
+  "Soap is now سوب"
+ ],
+ "SUBTITLE_AFCAVES_PRI_GETDOOROPEN143": [
+  "^2برايس: ^7سوب! افتح ذلك الباب!",
+  "Soap is now سوب"
+ ],
+ "SUBTITLE_AFCAVES_PRI_GIVEUSCOVER1110": [
+  "^2برايس: ^7غطنا بدرع الشغب يا سوب!",
+  "Soap is now سوب"
+ ],
+ "SUBTITLE_AC130_FCO_GOODKILL216": [
+  "^2ضابط AC-130: ^7قتل جيد. جيد.",
+  "Good kill is قتل جيد"
+ ],
+ "SUBTITLE_AC130_FCO_ISEEPIECES226": [
+  "^2ضابط AC-130: ^7أجل، قتل جيد. أرى قطعا صغيرة كثيرة هناك.",
+  "Good kill is قتل جيد"
+ ],
+ "SUBTITLE_AC130_FCO_KNOCKEDWIND228": [
+  "^2ضابط AC-130: ^7ربما انقطع نفسه فقط.",
+  "Knocked the wind out means breathless"
+ ],
+ "SUBTITLE_AFCAVES_PRI_DOGNEUTRALIZED412": [
+  "^2برايس: ^7تم تحييد الكلب، أعد خمسة أعداء سقطوا.",
+  "Ambiguous passive form for neutralized"
+ ]
+}

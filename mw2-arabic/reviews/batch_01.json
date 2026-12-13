@@ -1,0 +1,26 @@
+{
+ "AF_CAVES_FELL_TO_DEATH": [
+  "لم تكبح في الوقت المناسب.",
+  "Colloquial verb; match brake line"
+ ],
+ "AF_CAVES_OBJ_AMBUSH": [
+  "التق ببرايس وانصب كمينا للدورية المعادية.",
+  "Enemy was dropped"
+ ],
+ "AF_CAVES_RAN_OUT_OF_TIME": [
+  "لم تصل إلى مخرج الكهف في الوقت المحدد.",
+  "Time limit phrasing"
+ ],
+ "AIRPORT_FAIL_BLEW_COVER_FIRE": [
+  "انكشف غطاؤك... لا تطلق النار على فريق ماكاروف.",
+  "Fire needs its object"
+ ],
+ "ARCADIA_LASER_HINT": [
+  "اضغط^3 [{+actionslot 4}] ^7لتحديد هدف لمدرعة سترايكر.\nاستخدم^3 [{+attack}] ^7لتأكيد منطقة الهدف.",
+  "Stryker is a vehicle"
+ ],
+ "CGAME_PRESSYESNO": [
+  "اضغط '&&1' للموافقة، أو '&&2' للرفض",
+  "للا is ungrammatical"
+ ]
+}

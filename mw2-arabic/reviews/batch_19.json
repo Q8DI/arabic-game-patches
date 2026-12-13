@@ -1,0 +1,6 @@
+{
+"SO_KILLSPREE_INVASION_EOG_SOLID": ["قتل سهل/محكم", "'متين' (sturdy) is wrong for a solid kill"],
+"SO_KILLSPREE_INVASION_SCORE_KILL": ["قتل محكم!", "'متين' (sturdy) is wrong for a solid kill"],
+"SO_KILLSPREE_TRAINER_SCOREBOARD_CIVS_KILLED": ["تجنب إصابة المدنيين لنجوم أكثر", "avoid hitting civilians, not avoid civilians"],
+"SO_SABOTAGE_CLIFFHANGER_AA12_HELP": ["معلومات ميدانية\nسلاحك الأول، بندقية رش AA12 الآلية الكاتمة، فتاكة في القتال القريب. لكن احذر انتشارها الواسع ومداها القصير.", "automatic shotgun is رش, not a rifle"]
+}

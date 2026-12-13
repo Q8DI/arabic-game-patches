@@ -1,0 +1,58 @@
+{
+ "SUBTITLE_AC130_FCO_ARMEDPERSONNELCHURCH112": [
+  "^2ضابط AC-130: ^7أفراد مسلحون قادمون من الكنيسة، نطلب إذنا بالاشتباك.",
+  "coming from, not nearing, church"
+ ],
+ "SUBTITLE_AC130_FCO_CONFIRMYOUSEE35": [
+  "^2ضابط AC-130: ^7المصور، أكد أنك ترى خزان المياه.",
+  "\"TV\" is the camera operator"
+ ],
+ "SUBTITLE_AC130_NAV_CONFIRMCHURCH15": [
+  "^2ملاح AC-130: ^7المصور، أكد أنك ترى الكنيسة في البلدة.",
+  "\"TV\" is the camera operator"
+ ],
+ "SUBTITLE_AC130_FCO_DONOENGAGE28": [
+  "^2ضابط AC-130: ^7لا، لا. لا تشتبكوا، أكرر لا تشتبكوا مع أي مركبة على الطريق الرئيسي.",
+  "calque of \"negative\""
+ ],
+ "SUBTITLE_AC130_FCO_FIRINGTOCLOSE663": [
+  "^2ضابط AC-130: ^7لا تطلقوا النار، تطلقون على الأصدقاء! راقبوا الأضواء الوامضة، هؤلاء رجالنا!",
+  "\"check your fire\" means stop firing"
+ ],
+ "SUBTITLE_AC130_FCO_FLASHINGSTROBE62": [
+  "^2ضابط AC-130: ^7علم يا برافو سيكس. أيها الطاقم، الأصدقاء يغادرون المركبات ويتحركون سيرا نحو منطقة الإنزال. لا تطلقوا النار على من يحمل ضوءا وامضا.",
+  "wrong agreement"
+ ],
+ "SUBTITLE_AC130_FCO_LIGHTEMUP1024": [
+  "^2ضابط AC-130: ^7اضربوهم.",
+  "reads as \"set them alight\""
+ ],
+ "SUBTITLE_AC130_FCO_PARTIALLYCONCEALED42": [
+  "^2ضابط AC-130: ^7معادون يعدون كمينا على الطريق المنحني. تخفيهم الأشجار جزئيا.",
+  "they set the ambush"
+ ],
+ "SUBTITLE_AC130_FCO_SMOKEEM64": [
+  "^2ضابط AC-130: ^7أيها الطاقم، اقضوا عليهم.",
+  "calque of \"smoke them\""
+ ],
+ "SUBTITLE_AC130_PLT_SMOKEM44": [
+  "^2طيار AC-130: ^7الأهداف في القرية معادية. مسموح بالاشتباك. اقضوا عليهم.",
+  "calque of \"smoke them\""
+ ],
+ "SUBTITLE_AC130_NAV_DANGERCLOSE67": [
+  "^2ملاح AC-130: ^7أفراد العدو يطوقون منطقة الإنزال من جهات عدة. الخطر وشيك. ننصح بمدفع 25 ملم قرب المنطقة.",
+  "calque of \"danger close\""
+ ],
+ "SUBTITLE_AC130_NAV_SECONDARIES1169": [
+  "^2ملاح AC-130: ^7انفجارات.",
+  "means secondary explosions"
+ ],
+ "SUBTITLE_AC130_PRI_CHECKYOURFIRE116": [
+  "^2النقيب برايس: ^7وايلدفاير! الخطر وشيك! تطلقون قريبا جدا من موقعنا!",
+  "calque of \"danger close\""
+ ],
+ "SUBTITLE_AC130_PRI_CHECKYOURFIRE117": [
+  "^2النقيب برايس: ^7وايلدفاير، لا تطلقوا النار! كدتم تصيبوننا هذه المرة!",
+  "\"check your fire\" means stop firing"
+ ]
+}

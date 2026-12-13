@@ -1,0 +1,98 @@
+{
+ "SUBTITLE_AFCAVES_PRI_GRABASHEILD1118": [
+  "^2برايس: ^7سوب، خذ درع شغب وتقدمنا.",
+  "Soap is now سوب"
+ ],
+ "SUBTITLE_AFCAVES_PRI_HITFROMSIDES1313": [
+  "^2برايس: ^7سوب! اضربهم من الجانبين!",
+  "Soap is now سوب"
+ ],
+ "SUBTITLE_AFCAVES_PRI_HOLDUP01": [
+  "^2برايس: ^7سوب، مكانك.",
+  "Soap is now سوب"
+ ],
+ "SUBTITLE_AFCAVES_PRI_HOOKUPLETSGO07": [
+  "^2برايس: ^7سوب، اربط، هيا.",
+  "Soap is now سوب"
+ ],
+ "SUBTITLE_AFCAVES_PRI_MEETEMHEADON201": [
+  "^2برايس: ^7يبدو أننا سنواجههم وجها لوجه يا سوب.",
+  "Soap is now سوب"
+ ],
+ "SUBTITLE_AFCAVES_PRI_NOMISTAKES417": [
+  "^2برايس: ^7سوب، هؤلاء ليسوا مغفلين عاديين. لا أخطاء بعد الآن، هيا.",
+  "Soap is now سوب"
+ ],
+ "SUBTITLE_AFCAVES_PRI_PICKUPRIOTSHEILD21116": [
+  "^2برايس: ^7سوب، خذ درع شغب وتقدمنا. سأتولى الرماة!",
+  "Soap is now سوب"
+ ],
+ "SUBTITLE_AFCAVES_PRI_REPOSITIONING57": [
+  "^2برايس: ^7سوب، عائدون - أغير موقعي لأختفي.",
+  "Soap is now سوب"
+ ],
+ "SUBTITLE_AFCAVES_PRI_SOAPHOOKUP05": [
+  "^2برايس: ^7سوب، اربط.",
+  "Soap is now سوب"
+ ],
+ "SUBTITLE_AFCAVES_PRI_STICKTOPLAN415": [
+  "^2برايس: ^7يجب أن نعمل معا يا سوب - التزم الخطة المرة القادمة.",
+  "Soap is now سوب"
+ ],
+ "SUBTITLE_AFCAVES_PRI_TANGOSWITHTACLIGHTS83": [
+  "^2برايس: ^7سوب، عدوان بمصابيح تكتيكية ينزلان الدرج تحت الضوء الأحمر أمامنا تماما.",
+  "Soap is now سوب"
+ ],
+ "SUBTITLE_AFCAVES_PRI_THERMALSPIKE03": [
+  "^2برايس: ^7سوب، أرصد حرارة مرتفعة أمامنا. الكهف لا بد خلف الحافة.",
+  "Soap is now سوب"
+ ],
+ "SUBTITLE_AFCAVES_PRI_TOTHEWEST164": [
+  "^2برايس: ^7غربا يا سوب، هيا!",
+  "Soap is now سوب"
+ ],
+ "SUBTITLE_AFCAVES_PRI_WHATSTHEPROBLEM06": [
+  "^2برايس: ^7سوب، ما المشكلة؟ اربط بالدرابزين.",
+  "Soap is now سوب"
+ ],
+ "SUBTITLE_AFCHASE_PRI_DODGEHELI41": [
+  "^2برايس: ^7سوب، تفاد تلك المروحية!",
+  "Soap is now سوب"
+ ],
+ "SUBTITLE_AFCHASE_PRI_FULLPOWER34": [
+  "^2برايس: ^7سوب! ماذا تفعل!؟ بأقصى قوة، هيا!",
+  "Soap is now سوب"
+ ],
+ "SUBTITLE_AFCHASE_PRI_HOLDSTEADY101": [
+  "^2برايس: ^7سوب! ثبته!",
+  "Soap is now سوب"
+ ],
+ "SUBTITLE_AFCHASE_PRI_SOAP1221": [
+  "^2برايس: ^7سوب",
+  "Soap is now سوب"
+ ],
+ "SUBTITLE_AFCHASE_PRI_SOAPOUTTAHERE254": [
+  "^2برايس: ^7نيكولاي، يجب أن نخرج سوب من هنا...",
+  "Soap is now سوب"
+ ],
+ "SUBTITLE_AFCAVES_PRI_KEEPMOVING2026": [
+  "^2برايس: ^7لنواصل التحرك. ",
+  "Lets keep moving is a group suggestion"
+ ],
+ "SUBTITLE_AFCAVES_SC2_SENDVINSON59": [
+  "^1سرية الظل: ^7علم أوكسيد، سأرسل فينسون ولامبرت. بوتشر 7، انتهى.",
+  "Radio out is انتهى"
+ ],
+ "SUBTITLE_AFCAVES_SHP_DIRECTIVE116148": [
+  "^1شيبرد: ^7أنفذ التوجيه واحد واحد ستة برافو. إن بقيت بالداخل فستكرم خدمتك. شيبرد، انتهى.",
+  "Radio out is انتهى"
+ ],
+ "SUBTITLE_AFCAVES_SHP_SHEPOUT1121": [
+  "^1شيبرد: ^7إنه برايس. انسخوا المواد المهمة واحرقوا الباقي. كل الفرق - أخروهم فقط حتى نستعد للرحيل. شيبرد، انتهى.",
+  "Radio out is انتهى"
+ ],
+ "SUBTITLE_AFCHASE_LBP_DONTHAVEVISUAL18": [
+  "^2طيار ليتل بيرد: ^7النسر الذهبي، هنا كيستريل 3-2، فوق الخزان... لا رؤية، حول.",
+  "Gold Eagle spelled consistently"
+ ]
+}

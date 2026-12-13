@@ -1,0 +1,42 @@
+{
+ "PLATFORM_DYK_IW4_MSG2": [
+  "احصل على مكافآت سلاسل القتل بقتل أعداء متتالين دون أن تموت.",
+  "Plural kills word is wrong sense; use قتل أعداء"
+ ],
+ "PLATFORM_DYK_IW4_MSG22": [
+  "هاردلاين تخفض قتلا واحدا من مكافآت سلاسل القتل.",
+  "Wrong word sense for kill; unclear reduction"
+ ],
+ "PLATFORM_DYK_IW4_MSG4": [
+  "بعض مكافآت سلاسل القتل يمكن التحكم بها لكنها تتركك مكشوفا على الأرض.",
+  "Vulnerable was lost; needs exposed"
+ ],
+ "PLATFORM_DYK_MSG20": [
+  "اطلب الرادار! تنال رادارا لك ولفريقك بقتل 3 أعداء متتالين دون موت.",
+  "Wrong word sense for kills in a row"
+ ],
+ "PLATFORM_DYK_MSG21": [
+  "اطلب غارة جوية! بقتل 5 أعداء متتالين دون موت تطلب غارة على موقع تختاره.",
+  "Wrong word sense for kills in a row"
+ ],
+ "PLATFORM_DYK_MSG22": [
+  "اطلب مروحية! تنال دعما جويا بمروحية بقتل 7 أعداء متتالين دون موت.",
+  "Wrong word sense for kills in a row"
+ ],
+ "PLATFORM_DYK_MSG30": [
+  "استخدم سكينك! اطعن العدو بسكينك لقتل سريع ومذل.",
+  "Wrong word sense for kill"
+ ],
+ "PLATFORM_DYK_MSG31": [
+  "اركض أسرع! الجري السريع يرفع سرعتك لوقت قصير لكنك لا تستطيع استخدام سلاحك.",
+  "Ungrammatical clause after but"
+ ],
+ "PLATFORM_FOLLOWPREVIOUSPLAYER": [
+  "^3&&1^7 - السابق",
+  "Match the Next player wording"
+ ],
+ "PLATFORM_VEH_THROTTLE": [
+  "[W] تسارع",
+  "Throttle is acceleration, not fuel"
+ ]
+}

@@ -1,0 +1,4 @@
+{
+"SO_DEFUSE_FAVELA_ESCAPE_MISSION_FAILED_CIVILIAN": ["لا نقبل ضحايا مدنيين. اضبط نيرانك!", "'check your fire' means control your fire"],
+"SO_DOWNLOAD_ARCADIA_DEADQUOTE_HINT3": ["معلومات ميدانية\nاضغط ^3[{+actionslot 4}]^7 لليزر التصويب ثم ^3[{+attack}]^7 لتأمر سترايكر بقمع الهدف.\n", "'لأمر' reads as 'for the order of'"]
+}

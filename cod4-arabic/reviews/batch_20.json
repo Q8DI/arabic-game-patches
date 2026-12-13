@@ -1,0 +1,30 @@
+{
+ "SUBTITLE_HUNTED_ACC_COMINDOWN137": [
+  "^2ضابط AC-130: ^7مفهوم. نقصف.",
+  "Rounds are coming down, not landing"
+ ],
+ "SUBTITLE_CARGOSHIP_PRI_WEAPONSFREE24": [
+  "^2النقيب برايس: ^7أطلقوا النار.",
+  "Weapons free was a calque"
+ ],
+ "SUBTITLE_CARGOSHIP_PRI_STAYFROSTY97": [
+  "^2النقيب برايس: ^7ابقوا يقظين.",
+  "Stay frosty means stay alert"
+ ],
+ "SUBTITLE_CARGOSHIP_GM1_TWOREADY93": [
+  "^2SAS: ^72 جاهز.",
+  "Number two is ready, not \"two ready\""
+ ],
+ "SUBTITLE_CARGOSHIP_PRI_GOTCHA1220": [
+  "^2النقيب برايس: ^7أمسكتك!",
+  "Gotcha here means caught you"
+ ],
+ "SUBTITLE_HUNTED_PRI_100METRES136": [
+  "^2النقيب برايس: ^7وورهامر - مهمة قصف - قصف قريب منا! مدرعات ومشاة العدو على بعد 100 متر جنوب غرب موقعنا، حول.",
+  "Danger close was a calque"
+ ],
+ "SUBTITLE_HUNTED_UK2_BOTHPILOTSDEAD113": [
+  "^2غاز: ^7بولسن والطياران ماتوا يا سيدي.",
+  "Subject must be nominative"
+ ]
+}

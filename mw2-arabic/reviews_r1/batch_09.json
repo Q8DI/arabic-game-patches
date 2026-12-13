@@ -1,0 +1,10 @@
+{
+ "MENU_IWNET_LOGIN_NOTENTITLED": ["هذا الحساب لا يستطيع دخول Modern Warfare 2.", "'لا يدخل' loses 'not able to'"],
+ "MENU_IWNET_NAME_TAKEN": ["اسم الحساب مستخدم بالفعل.", "Calque 'مأخوذ'; natural wording is مستخدم"],
+ "MENU_IWNET_RP_NOUSER": ["لم يتم تحديد اسم حساب.", "Unmarked passive read as active verb"],
+ "MENU_IWNET_RP_TOOSOON": ["تم تصفير كلمة سر هذا الحساب مؤخرا. انتظر دقائق وحاول مجددا.", "Unmarked passive read as active verb"],
+ "MENU_LEAVEMPGAMEWARNINGPARTYHOST": ["إن انضممت لجلسة أخرى ستفكك فريقك. تفكيك الفريق؟", "'سيحل' means will settle; disband is تفكيك"],
+ "MENU_LOAD_LAST_SAVE": ["حمل آخر حفظ", "Menu verb form inconsistent with حمل لعبة"],
+ "MENU_MAXIMUM_PLAYERS": ["حد اللاعبين:  ", "Ungrammatical 'أقصى لاعبين'"],
+ "MENU_MERGEDLOBBIES": ["تم دمج الغرف بنجاح", "Unmarked passive read as active verb"]
+}

@@ -1,0 +1,19 @@
+{
+ "SUBTITLE_TRAIN_CPD_CANTFINISHSPRINT1028": ["^2العريف دن: ^7لن تنهي قبل أن تركض يا ألين. عد للدائرة الحمراء واركض حتى النهاية.", "sprint is اركض; اعد clashes with أعد"],
+ "SUBTITLE_TRAIN_CPD_DIDNTSPRINT1026": ["^2العريف دن: ^7لم تركض أيها الجندي. عد للدائرة الحمراء واركض إلى المخرج.", "لم تعد means did not return"],
+ "SUBTITLE_TRAIN_CPD_GOBACKANDSPRINT1027": ["^2العريف دن: ^7عليك أن تركض أيها الجندي. عد للدائرة الحمراء واركض حتى النهاية.", "sprint is اركض; اعد clashes with أعد"],
+ "SUBTITLE_TRAIN_CPD_MOVESPRINT1033": ["^2العريف دن: ^7تحرك! اركض!", "sprint is اركض; اعد clashes with أعد"],
+ "SUBTITLE_TRAIN_CPD_NEEDTOSPRINT1025": ["^2العريف دن: ^7عليك أن تركض لإكمال المسار. عد للدائرة الحمراء وحاول مجددا.", "sprint is اركض"],
+ "SUBTITLE_TRAIN_CPD_NOWSPRINT1035": ["^2العريف دن: ^7اركض إلى المخرج الآن! تحرك! تحرك!", "sprint is اركض; اعد clashes with أعد"],
+ "SUBTITLE_TRAIN_CPD_SPRINT109": ["^2العريف دن: ^7اركض إلى المخرج! الوقت يمر!", "sprint is اركض; اعد clashes with أعد"],
+ "SUBTITLE_TRAIN_CPD_SPRINTALLENGOGOGO1034": ["^2العريف دن: ^7اركض يا ألين! هيا هيا!", "sprint is اركض; اعد clashes with أعد"],
+ "SUBTITLE_TRAIN_CPD_SPRINTTOEXIT1032": ["^2العريف دن: ^7هيا! اركض إلى المخرج!", "sprint is اركض; اعد clashes with أعد"],
+ "SUBTITLE_TRAIN_CPD_VERYNICE1213": ["^2العريف دن: ^7كان ذلك رائعا. اجتزت المسار كمحترف حقيقي.", "run like a pro was misread as sprint command"],
+ "SUBTITLE_TRAIN_CPD_CIVILIANS125": ["^2العريف دن: ^7لا يكفي يا ألين. قتلت مدنيين كثيرين. أعد المحاولة.", "wrong plural of كثير"],
+ "SUBTITLE_TRAIN_CPD_CIVILIANS125_1": ["^2العريف دن: ^7لا يكفي يا ألين. قتلت مدنيين كثيرين. ادخل مجددا.", "wrong plural of كثير"],
+ "SUBTITLE_TRAIN_CPD_LONGANDCIVILIANS121": ["^2العريف دن: ^7لا يكفي يا ألين. تأخرت وقتلت مدنيين كثيرين. أعد.", "wrong plural of كثير"],
+ "SUBTITLE_TRAIN_CPD_LONGANDCIVILIANS121_1": ["^2العريف دن: ^7لا يكفي يا ألين. تأخرت وقتلت مدنيين كثيرين. أعد المحاولة.", "wrong plural of كثير"],
+ "SUBTITLE_TRAIN_CPD_JUMPTHEDITCH1220": ["^2العريف دن: ^7اعبر الخندق!", "اقفز takes فوق; use اعبر"],
+ "SUBTITLE_TRAIN_FLY_TRYAFEW117": ["^2الرقيب فولي: ^7لنجرب المزيد.", "بعضا آخر is a calque"],
+ "SUBTITLE_TRAIN_FLY_YOUREARANGER79": ["^2الرقيب فولي: ^7أنت رينجر أيها الجندي. أعرف أنك قادر على تقريب القنبلة أكثر، مفهوم؟", "meaning: you can, not you do"]
+}

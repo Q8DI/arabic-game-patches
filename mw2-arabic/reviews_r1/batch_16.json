@@ -1,0 +1,4 @@
+{
+ "PMC_OBJECTIVE_EXTRACT": ["اذهب إلى منطقة الإجلاء.", "Misspelled imperative of reach; use go to"],
+ "PMC_TYPE_OBJECTIVE_DESC": ["أكمل هدفا ثم اذهب لمنطقة الإجلاء قبل انتهاء الوقت.", "واصل means continue, not reach"]
+}

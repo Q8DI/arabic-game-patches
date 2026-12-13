@@ -1,0 +1,58 @@
+{
+ "SUBTITLE_LAUNCHFACILITY_A_GM1_HIND12OCLOCK21": [
+  "^2SAS: ^7هايند! الساعة 12 فوق!",
+  "\"high\" was dropped"
+ ],
+ "SUBTITLE_LAUNCHFACILITY_A_GM4_FULLPLATOON35": [
+  "^2فريق القنص الثاني: ^7هنا فريق القنص الثاني. فصيل كامل على الأقل يتقدم من المدرج أمامكم. سنحاول إضعافه قبل وصوله إلى موقعكم، انتهى.",
+  "radio \"out\" is انتهى"
+ ],
+ "SUBTITLE_LAUNCHFACILITY_A_GM4_HOSTILESLIGHTARMOR62": [
+  "^2فريق القنص الثاني: ^7هنا فريق القنص الثاني. أعداء ومدرعات خفيفة قادمة من الشمال. أقترح أن تجلبوا سي فور أو أسلحة ثقيلة، حول.",
+  "missing hamza"
+ ],
+ "SUBTITLE_LAUNCHFACILITY_A_GRG_BULLETSGRENADES321": [
+  "^2الرقيب غريغز: ^7الرصاص والقنابل لا تكفي! نحتاج صواريخ أو سي فور!",
+  "verb agreement"
+ ],
+ "SUBTITLE_LAUNCHFACILITY_A_GRG_EYESOPEN65": [
+  "^2غاز: ^7ابحثوا عن قواذف RPG! نستعملها لتدمير المدرعات من بعيد!",
+  "means look for them, not beware"
+ ],
+ "SUBTITLE_LAUNCHFACILITY_A_PRI_FINDRPG322": [
+  "^2غاز: ^7ابحث عن RPG معاد أو ضع سي فور!",
+  "banned \"X للعدو\" form"
+ ],
+ "SUBTITLE_LAUNCHFACILITY_A_US_LEAD_NORTHTARMAC72": [
+  "^2النقيب برايس: ^7مفهوم أيها الفريق الثالث! نلتقيكم عند الطرف الشمالي للمدرج قرب فتحات التهوية، انتهى!",
+  "ungrammatical vocative"
+ ],
+ "SUBTITLE_LAUNCHFACILITY_B_GM1_TRYPULLING562": [
+  "^2غاز: ^7لا يا سيدي. لكن يمكنك أن تشد إن كان ذلك يريحك.",
+  "calque of \"negative\""
+ ],
+ "SUBTITLE_LAUNCHFACILITY_B_GM2_CHECKFEED2911": [
+  "^2المارينز: ^7سيدي، انظر إلى بث المراقبة! إنه زاخايف. إنه يهرب!",
+  "fleeing, not aircraft take-off"
+ ],
+ "SUBTITLE_LAUNCHFACILITY_B_GM2_CHECKFEED91": [
+  "^2المارينز: ^7سيدي، انظر إلى بث المراقبة! زاخايف يهرب. ما هذا -",
+  "fleeing, not aircraft take-off"
+ ],
+ "SUBTITLE_LAUNCHFACILITY_B_GM2_REGROUP19": [
+  "^2المارينز: ^7مفهوم يا سيدي. ننسحب لننضم للفريق الثاني. يانكي 6 انتهى.",
+  "reads as close combat"
+ ],
+ "SUBTITLE_LAUNCHFACILITY_B_GRG_FLASHOUT510": [
+  "^2الرقيب غريغز: ^7صوتية!",
+  "glossary: flashbang is صوتية"
+ ],
+ "SUBTITLE_LAUNCHFACILITY_B_HQR_11MINS22": [
+  "^2القيادة: ^7النقيب برايس، نرسل لفريقك رموز الإلغاء اللازمة لتفجير الصواريخ في الجو. أمامكم إحدى عشرة دقيقة قبل وصولها إلى الساحل الشرقي، حول.",
+  "wrong number gender"
+ ],
+ "SUBTITLE_KILLHOUSE_PRI_WHEELSUP142": [
+  "^2النقيب برايس: ^7أيها السادة، مهمة السفينة تقررت. جهزوا أنفسكم. الإقلاع عند 0200. انصرفوا.",
+  "\"is a go\" means approved"
+ ]
+}

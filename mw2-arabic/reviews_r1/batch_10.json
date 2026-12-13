@@ -1,0 +1,10 @@
+{
+ "MENU_NETWORK_COOP": ["متصل", "Slang transliteration; natural word for Online"],
+ "MENU_NORMAL_MAP_RESOLUTION": ["دقة خريطة النورمال", "Normal map is a texture type, not ordinary map"],
+ "MENU_NOSEARCHRESULTS": ["لا توجد ألعاب", "Ungrammatical 'لا ألعاب'"],
+ "MENU_NO_SAVE_DEVICE_WARNING": ["لم يتم اختيار جهاز حفظ؛\nلن تتمكن من حفظ تقدمك.", "Unmarked passive read as active verb"],
+ "MENU_NUMBER_OF_DYNAMIC_LIGHTS": ["عدد الإضاءات المتغيرة", "Match fixed wording of Dynamic Lights"],
+ "MENU_PRESTIGE_RESET_TITLE2": ["المزيد", "Incomplete phrase مزيد"],
+ "MENU_PRESTIGE_RESET_WARNING2": ["للبرستيج ثمن: كل ما فتحته من أسلحة وخبرة وتحديات يعاد تصفيره؛ عليك الترقي لاستعادته.\n\nترتيبك في اللوحات والألقاب والشعارات ووسم العشيرة وقوائم اللعب فقط لا يتأثر.", "Meaning inverted: only these stay unaffected"],
+ "MENU_RANKED_DESCRIPTION": ["جد مباراة مصنفة للعب التنافسي. لا يمكن دعوة الأصدقاء إليها.", "Wrong grammar and meaning for cannot be invited"]
+}

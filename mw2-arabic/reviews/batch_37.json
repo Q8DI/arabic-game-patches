@@ -1,0 +1,6 @@
+{
+"WEAPON_M16_SHOTGUN": ["M16A4 ببندقية رش", "'مع رش' is cryptic; underbarrel shotgun needs the noun"],
+"WEAPON_M4_CARBINE_SHOTGUN": ["M4A1 ببندقية رش", "'مع رش' is cryptic; underbarrel shotgun needs the noun"],
+"WEAPON_MASADA_SHOTGUN": ["ACR ببندقية رش", "'مع رش' is cryptic; underbarrel shotgun needs the noun"],
+"WEAPON_ONE_MAN_ARMY": ["جيش رجل واحد", "جيش وحيد means a lonely army"]
+}

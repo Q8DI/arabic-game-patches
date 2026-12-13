@@ -1,0 +1,6 @@
+{
+ "MENU_STANCE_DOWN": ["اخفض وضعك", "Match Stance Up wording"],
+ "MENU_VOICE_VOLUME": ["صوت الدردشة", "Was identical to game volume wording"],
+ "MENU_VOICE_VOLUME_CAPS": ["صوت الدردشة", "Was identical to game volume wording"],
+ "MENU_WAITING_FOR_MORE_PLAYERS1": ["بانتظار مزيد من اللاعبين", "Dual form meant exactly two players"]
+}

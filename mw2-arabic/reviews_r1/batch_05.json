@@ -1,0 +1,7 @@
+{
+ "GULAG_PRICE_KILLED": ["تم قتل الأسير. فشلت المهمة.", "Unmarked passive read as active verb"],
+ "HELLFIRE_DESTROYED": ["تم تدمير طائرة بريداتور.", "Unmarked passive read as active verb"],
+ "HELLFIRE_FIRE": ["-تم إطلاق الصاروخ-", "Unmarked passive read as command"],
+ "INVASION_HELLFIRE_FIRE": ["-تم إطلاق الصاروخ-", "Unmarked passive read as command"],
+ "INVASION_FAIL_SENTRY": ["تم تدمير المدفع الحارس M-5.", "Unmarked passive read as active verb"]
+}

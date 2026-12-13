@@ -1,0 +1,7 @@
+out/*.png
+out/*.ff
+out/*.iwi
+out/changed_files.json
+out/too_long.json
+out/rec/
+out/sheets*/

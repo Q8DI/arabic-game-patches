@@ -1,0 +1,22 @@
+{
+ "SUBTITLE_FAVELA_CMT_FARRIGHT101": [
+  "^2النقيب ماكتافيش: ^7غوست، أتجه إلى أقصى اليمين!",
+  "Missing preposition إلى"
+ ],
+ "SUBTITLE_FAVELA_GST_ALLEYSBELOW718": [
+  "^2غوست: ^7أنا في أثره! يحاول العودة عبر الأزقة بالأسفل!",
+  "I'm onto him is not ألحقت به (I attached to him)"
+ ],
+ "SUBTITLE_FAVELA_GST_ANOTHERLEGSHOT726": [
+  "^2غوست: ^7لدي تصويبة واضحة أخرى للساق!",
+  "Missing I've got a clear shot meaning"
+ ],
+ "SUBTITLE_FAVESC_CMT_PICKUSUP113": [
+  "^2النقيب ماكتافيش: ^7قل لي شيئا لا أعرفه! فقط استعد لالتقاطنا!",
+  "إقلال means reduce; pick us up is التقاط"
+ ],
+ "SUBTITLE_GULAG_CMT_HESWITHUS121": [
+  "^2النقيب ماكتافيش: ^7ارمه أرضا!",
+  "Drop it means throw down, not أسقطه (kill)"
+ ]
+}

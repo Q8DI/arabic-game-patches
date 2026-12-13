@@ -1,0 +1,12 @@
+{
+ "WEAPON_PP2000_ROF": ["PP2000 إطلاق سريع", "رمي means throwing; firing is إطلاق"],
+ "WEAPON_RPD_ROF": ["RPD إطلاق سريع", "رمي means throwing; firing is إطلاق"],
+ "WEAPON_SA80_ROF": ["L86 LSW إطلاق سريع", "رمي means throwing; firing is إطلاق"],
+ "WEAPON_SCAR_ROF": ["SCAR-H إطلاق سريع", "رمي means throwing; firing is إطلاق"],
+ "WEAPON_TAVOR_ROF": ["TAR-21 إطلاق سريع", "رمي means throwing; firing is إطلاق"],
+ "WEAPON_TMP_ROF": ["TMP إطلاق سريع", "رمي means throwing; firing is إطلاق"],
+ "WEAPON_UMP45_ROF": ["UMP45 إطلاق سريع", "رمي means throwing; firing is إطلاق"],
+ "WEAPON_UZI_ROF": ["Mini-Uzi إطلاق سريع", "رمي means throwing; firing is إطلاق"],
+ "WEAPON_RPG_LOCKAIR": ["RPG-7 تثبيت", "lock-on is تثبيت, not door lock"],
+ "WEAPON_STINGER_LOCKAIR": ["Stinger تثبيت", "lock-on is تثبيت, not door lock"]
+}

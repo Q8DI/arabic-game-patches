@@ -1,0 +1,6 @@
+{
+"MENU_STATS": ["إحصاء", "stats are إحصاء; نتائج means scores"],
+"MENU_STATS_CAPS": ["إحصاء", "stats are إحصاء; نتائج means scores"],
+"MENU_SWITCHTOMULTIPLAYER": ["التحويل للعب الجماعي؟", "'الجماعي' alone is not a mode name"],
+"MENU_SP_VETERAN_IS_EXTREMELY_DIFFICULT": ["المخضرم صعب للغاية، هل أنت متأكد من اللعب بصعوبة المخضرم؟", "Veteran is مخضرم in menu labels, not قدير"]
+}

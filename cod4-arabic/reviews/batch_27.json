@@ -1,0 +1,50 @@
+{
+ "VIDSUBTITLES_HUNTED_VIDEO11": [
+  "^2غاز: ^7نيكولاي معنا! ننقله إلى الملجأ الآمن في هامبورغ!",
+  "Rescued ally, not captured"
+ ],
+ "VIDSUBTITLES_AMBUSH_VIDEO11": [
+  "^2الرقيب غريغز: ^7حسنا، نلنا من ذلك الوغد.",
+  "Got that bastard: he was killed"
+ ],
+ "VIDSUBTITLES_AMBUSH_VIDEO13": [
+  "^2غاز: ^7عمران زاخايف إذن؟ رجل شبح. المعلومات تقول إنه توارى عن الأنظار.",
+  "Gone underground means went into hiding"
+ ],
+ "VIDSUBTITLES_AMBUSH_VIDEO16": [
+  "^2الرقيب غريغز: ^7مدلل أبيه.",
+  "Old phrase means a son of unknown father"
+ ],
+ "VIDSUBTITLES_BOG_A_VIDEO14": [
+  "^2الملازم فاسكيز: ^7برافو 6 مفهوم، حول.",
+  "Copies is radio acknowledgement"
+ ],
+ "VIDSUBTITLES_BOG_A_VIDEO16": [
+  "^2القيادة: ^7الملازم فاسكيز، وحدتك للمرافقة، حول.",
+  "Shotgun means riding escort"
+ ],
+ "VIDSUBTITLES_ICBM_VIDEO23": [
+  "^2النقيب برايس: ^7اقتربت القفزة الثانية. فريق برافو تقاربوا. انطلقوا.",
+  "Approaching was dropped"
+ ],
+ "VIDSUBTITLES_LAUNCHFACILITY_B_VIDEO15": [
+  "^2النقيب برايس: ^7غاز، اذهب مع الأمريكيين واقتحم محطة الأمن. سوب وغريغز وأنا إلى غرفة التحكم.",
+  "Hit means assault"
+ ],
+ "VIDSUBTITLES_VILLAGE_DEFEND_VIDEO12": [
+  "^2النقيب برايس: ^7لا ينفع. سنكون موتى قبلها بعشر دقائق.",
+  "Dead ten minutes before it arrives"
+ ],
+ "VILLAGE_DEFEND_GET_TO_THE_LZ": [
+  "إلى المهبط.",
+  "LZ is the landing spot"
+ ],
+ "VILLAGE_DEFEND_HELICOPTER_EXTRACTION": [
+  "إلى المهبط : ",
+  "LZ is the landing spot"
+ ],
+ "VILLAGE_ASSAULT_INTROSCREEN_LINE_1": [
+  "'المخبأ'",
+  "Match Safehouse in the mission menu"
+ ]
+}

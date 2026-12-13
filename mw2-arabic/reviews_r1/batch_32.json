@@ -1,0 +1,16 @@
+{
+ "SUBTITLE_ROADKILL_FLY_RPGTOPFLOOR813": ["^2الرقيب فولي: ^7RPG! في الأعلى أمامنا!", "dead ahead was dropped"],
+ "SUBTITLE_ROADKILL_SHP_GOODWORK122": ["^2شيبرد: ^7أيها السادة، أحسنتم بالسيطرة على البلدة.", "calque of taking the town"],
+ "SUBTITLE_SO_CHOP_INV_HP1_FRIENDLY_01117": ["^2غنسلنجر 1: ^7أيها الرامي، انتبه، هذا جندي صديق!", "friendly means friendly soldier"],
+ "SUBTITLE_SO_CHOP_INV_HP1_FRIENDLY_03121": ["^2غنسلنجر 1: ^7هذا جندي صديق في الأسفل أيها الرامي! ركز!", "friendly means friendly soldier"],
+ "SUBTITLE_SO_CHOP_INV_HP1_GUNNER12": ["^2غنسلنجر 1: ^7أيها الرامي، مسموح لك بضرب الأعداء. انتبه للقوات الصديقة على الأرض، حول.", "friendlies means friendly forces"],
+ "SUBTITLE_SO_DWNLD_HQR_LAPTOPS21": ["^2أوفرلورد: ^7عدة حواسيب محمولة متينة في منطقتكم تحوي معلومات ثمينة.", "ruggedized laptop wrong word"],
+ "SUBTITLE_SO_HID_GHIL_DO_BETTER19": ["^2غوست: ^7يمكنك أداء أفضل", "ungrammatical: can you better"],
+ "SUBTITLE_SO_HID_GHIL_GOODNIGHT11": ["^2غوست: ^7ليلة سعيدة", "literal calque of goodnight"],
+ "SUBTITLE_SO_TF_1_CIV_KILL_WARNING149": ["^2غوست: ^7سقوط ضحايا مدنيين غير مقبول!", "casualties means victims, not hit"],
+ "SUBTITLE_SO_TF_1_FAIL_BLEEDOUT116": ["^2غوست: ^7انظر، نعمل كفريق. لا نترك أحدا خلفنا!", "ambiguous active verb changed meaning"],
+ "SUBTITLE_SO_TF_1_SUCCESS_JERK155": ["^2غوست: ^7أحسنت، لكن يمكنك أداء أفضل.", "ungrammatical: can you better"],
+ "SUBTITLE_SO_TF_1_TIME_HURRY18": ["^2غوست: ^7الوقت يكاد ينتهي! سنلحق بالكاد!", "calque of this is gonna be close"],
+ "SUBTITLE_SO_TRAINER_MISSEDTARGET11": ["^2الرينجر 1: ^7فاتك هدف، ارجع وأصبه.", "shoot it needs object, أطلق عليه incomplete"],
+ "SUBTITLE_SO_TRAINER_TOOMANYCIV15": ["^2الرينجر 1: ^7أصبت مدنيين كثيرين، أعد المحاولة.", "wrong plural of كثير"]
+}

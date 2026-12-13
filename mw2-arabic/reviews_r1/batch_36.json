@@ -1,0 +1,8 @@
+{
+ "WEAPON_AK47_ROF": ["AK-47 إطلاق سريع", "رمي means throwing; firing is إطلاق"],
+ "WEAPON_FAL_ROF": ["FAL إطلاق سريع", "رمي means throwing; firing is إطلاق"],
+ "WEAPON_FAMAS_ROF": ["FAMAS إطلاق سريع", "رمي means throwing; firing is إطلاق"],
+ "WEAPON_FN2000_ROF": ["F2000 إطلاق سريع", "رمي means throwing; firing is إطلاق"],
+ "WEAPON_FLASH_GRENADE": ["قنبلة صوتية", "glossary: flashbang is قنبلة صوتية"],
+ "WEAPON_DESERTEAGLEGOLD": ["Desert Eagle ذهبي", "consistent with ذهبي in golden camo"]
+}

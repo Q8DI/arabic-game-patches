@@ -1,0 +1,34 @@
+{
+ "BLACKOUT_INTRO_5": [
+  "فوج SAS 22",
+  "Same English, same Arabic; SAS was dropped"
+ ],
+ "CARGOSHIP_LINE5": [
+  "فوج SAS 22",
+  "Same English, same Arabic; SAS was dropped"
+ ],
+ "BLACKOUT_CUT_OFF_ENEMY_REINFORCEMENTS": [
+  "اقطع تعزيزات العدو عند محطة الطاقة.",
+  "Reinforcements, not supplies"
+ ],
+ "BOG_A_PLANT_THE_IR_BEACON_TO": [
+  "ضع منارة IR لطلب الدعم الجوي.",
+  "Infrared is not thermal"
+ ],
+ "CARGOSHIP_LAPTOP_HINT": [
+  "اضغط^3 &&1 ^7لأخذ قائمة الشحن.",
+  "Match manifest in dialogue"
+ ],
+ "CARGOSHIP_OBJ_LAPTOP": [
+  "خذ قائمة الشحن.",
+  "Match manifest in dialogue"
+ ],
+ "CARGOSHIP_NOBODY_MAKES_THEIR_FIRST": [
+  "لا أحد ينجح بالقفزة الأولى...",
+  "Means nobody makes the first jump"
+ ],
+ "DEADQUOTE_COST_AC130U": [
+  "ثمن طائرة AC-130U واحدة: 190 مليون دولار",
+  "Gunship is not a fighter jet"
+ ]
+}

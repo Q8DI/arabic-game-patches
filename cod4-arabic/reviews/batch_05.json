@@ -1,0 +1,7 @@
+{
+ "INTROSCREEN_MOSCOW_DATE": ["17/12/1941", "Meaningless month abbreviation."],
+ "INTROSCREEN_DOWNTOWN_SNIPER_TITLE": ["\"الرفيق القناص\"", "Comrade is a title, not 'friendly'."],
+ "INTROSCREEN_DEMOLITION_INFO": ["3 مربعات شمال شارع سوليتشنايا", "Calque of city blocks."],
+ "ICBM_INTROSCREEN_LINE_5": ["فوج SAS رقم 22", "SAS was dropped; match other mission."],
+ "JEEPRIDE_INTROSCREEN_LINE5": ["فوج SAS رقم 22", "SAS was dropped; match other mission."]
+}

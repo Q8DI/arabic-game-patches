@@ -1,0 +1,182 @@
+{
+ "SUBTITLE_CLIFF_PRI_SILENCERS43": [
+  "^2النقيب ماكتافيش: ^7هناك سبب لجلبنا الكواتم.",
+  "لسبب ما means for some reason; wrong sense"
+ ],
+ "SUBTITLE_CONT_CMT_BTRDESTROYED2619": [
+  "^2سوب: ^7إصابة ممتازة. تم تدمير BTR.",
+  "Bare past verb reads as you destroyed; use passive"
+ ],
+ "SUBTITLE_CONT_CMT_DIRECTHIT2628": [
+  "^2سوب: ^7إصابة مباشرة",
+  "Direct hit is إصابة مباشرة, consistent with batch"
+ ],
+ "SUBTITLE_CONT_CMT_GOODEFFECTKIA2623": [
+  "^2سوب: ^7إصابة ممتازة. تدمير عدة مركبات معادية.",
+  "Ungrammatical word order"
+ ],
+ "SUBTITLE_CONT_CMT_GOODHITVEHICLES2622": [
+  "^2سوب: ^7إصابة جيدة. تم تدمير عدة مركبات.",
+  "Use passive for destroyed"
+ ],
+ "SUBTITLE_CONT_CMT_GOODKILLTRUCK2621": [
+  "^2سوب: ^7إصابة جيدة. تدمير الشاحنة.",
+  "Use passive for destroyed"
+ ],
+ "SUBTITLE_CONT_PRI_3MANPATROL132": [
+  "^2النقيب برايس: ^7دورية ثلاثية أمامنا مباشرة.",
+  "Calque; unclear دورية ثلاثة"
+ ],
+ "SUBTITLE_CONT_PRI_HESALERTED114": [
+  "^2النقيب برايس: ^7لقد تنبه! اختبئ!",
+  "انتبه reads as command; should be report"
+ ],
+ "SUBTITLE_CONT_PRI_HUGTHEWALLS92": [
+  "^2النقيب برايس: ^7الزموا الجدران!",
+  "Hug the walls is not الصقوا; use الزموا"
+ ],
+ "SUBTITLE_CONT_CMT_2NDUAV1812": [
+  "^2سوب: ^7مفهوم. بريداتور الثانية تكاد تصل. اجعلها مفيدة، فهي ليست رخيصة.",
+  "Soap is now سوب"
+ ],
+ "SUBTITLE_CONT_CMT_30SECS2016": [
+  "^2سوب: ^730 ثانية! تحرك!",
+  "Soap is now سوب"
+ ],
+ "SUBTITLE_CONT_CMT_3KILLS2626": [
+  "^2سوب: ^7إصابة جيدة. ثلاثة قتلى على الأقل.",
+  "Soap is now سوب"
+ ],
+ "SUBTITLE_CONT_CMT_60SECS2014": [
+  "^2سوب: ^760 ثانية!",
+  "Soap is now سوب"
+ ],
+ "SUBTITLE_CONT_CMT_90SECS2012": [
+  "^2سوب: ^790 ثانية!",
+  "Soap is now سوب"
+ ],
+ "SUBTITLE_CONT_CMT_AGMOFFLINE268": [
+  "^2سوب: ^7AGM متوقفة.",
+  "Soap is now سوب"
+ ],
+ "SUBTITLE_CONT_CMT_AGMONLINE264": [
+  "^2سوب: ^7صاروخ AGM جاهز.",
+  "Soap is now سوب"
+ ],
+ "SUBTITLE_CONT_CMT_AGMREADY262": [
+  "^2سوب: ^7صاروخ AGM جاهز.",
+  "Soap is now سوب"
+ ],
+ "SUBTITLE_CONT_CMT_BASEONALERT202": [
+  "^2سوب: ^7القاعدة بحالة تأهب!",
+  "Soap is now سوب"
+ ],
+ "SUBTITLE_CONT_CMT_BETTERHURRY203": [
+  "^2سوب: ^7أسرع. أمامك دقائق قليلة قبل أن تغوص الغواصة.",
+  "Soap is now سوب"
+ ],
+ "SUBTITLE_CONT_CMT_DIRECTHITJEEP2620": [
+  "^2سوب: ^7إصابة مباشرة للجيب.",
+  "Soap is now سوب"
+ ],
+ "SUBTITLE_CONT_CMT_DIRECTHITSHELO2618": [
+  "^2سوب: ^7إصابة مباشرة للمروحية. رمية جيدة يا روتش.",
+  "Soap is now سوب"
+ ],
+ "SUBTITLE_CONT_CMT_FAREAST14": [
+  "^2سوب: ^7مفهوم. بقية الفريق هبطوا قرب غوست، بعيدا نحو الشرق.",
+  "Soap is now سوب"
+ ],
+ "SUBTITLE_CONT_CMT_FIVEPLUSKIAS2624": [
+  "^2سوب: ^7خمسة قتلى أو أكثر. إصابة جيدة.",
+  "Soap is now سوب"
+ ],
+ "SUBTITLE_CONT_CMT_GOTATTENTION201": [
+  "^2سوب: ^7لفت ذلك انتباههم!",
+  "Soap is now سوب"
+ ],
+ "SUBTITLE_CONT_CMT_HALWAYTHERE2010": [
+  "^2سوب: ^7قطعت نصف الطريق!",
+  "Soap is now سوب"
+ ],
+ "SUBTITLE_CONT_CMT_HATEDOGS24": [
+  "^2سوب: ^7أكره الكلاب.",
+  "Soap is now سوب"
+ ],
+ "SUBTITLE_CONT_CMT_HAVEYOUBACK27": [
+  "^2سوب: ^7سعيد بعودتك يا عجوز.",
+  "Soap is now سوب"
+ ],
+ "SUBTITLE_CONT_CMT_HESDOWN2629": [
+  "^2سوب: ^7سقط.",
+  "Soap is now سوب"
+ ],
+ "SUBTITLE_CONT_CMT_MUTLIPLECONFIRMED2625": [
+  "^2سوب: ^7عدة قتلى مؤكدين. عمل جيد.",
+  "Soap is now سوب"
+ ],
+ "SUBTITLE_CONT_CMT_PREDATORDOWN2613": [
+  "^2سوب: ^7سقطت طائرة بريداتور.",
+  "Soap is now سوب"
+ ],
+ "SUBTITLE_CONT_CMT_PREDATOROFFLINE22616": [
+  "^2سوب: ^7طائرة بريداتور متوقفة.",
+  "Soap is now سوب"
+ ],
+ "SUBTITLE_CONT_CMT_PREDATOROFFLINE2614": [
+  "^2سوب: ^7طائرة بريداتور متوقفة.",
+  "Soap is now سوب"
+ ],
+ "SUBTITLE_CONT_CMT_REARMHELLFIRES2610": [
+  "^2سوب: ^7أجهز AGM. انتظر.",
+  "Soap is now سوب"
+ ],
+ "SUBTITLE_CONT_CMT_REPEATONLINE266": [
+  "^2سوب: ^7صاروخ AGM جاهز. أكرر، صاروخ AGM جاهز.",
+  "Soap is now سوب"
+ ],
+ "SUBTITLE_CONT_CMT_ROGERTHAT147": [
+  "^2سوب: ^7مفهوم.",
+  "Soap is now سوب"
+ ],
+ "SUBTITLE_CONT_CMT_ROGERTHAT2212": [
+  "^2سوب: ^7مفهوم!",
+  "Soap is now سوب"
+ ],
+ "SUBTITLE_CONT_CMT_THEYREDOWN2627": [
+  "^2سوب: ^7سقطوا.",
+  "Soap is now سوب"
+ ],
+ "SUBTITLE_CONT_CMT_UAVDOWN2612": [
+  "^2سوب: ^7سقط دعم UAV.",
+  "Soap is now سوب"
+ ],
+ "SUBTITLE_CONT_CMT_UAVOFFLINE22617": [
+  "^2سوب: ^7UAV متوقفة.",
+  "Soap is now سوب"
+ ],
+ "SUBTITLE_CONT_CMT_UAVOFFLINE2615": [
+  "^2سوب: ^7UAV متوقفة.",
+  "Soap is now سوب"
+ ],
+ "SUBTITLE_CONT_CMT_WHATHAPPENED187": [
+  "^2سوب: ^7ماذا حدث للتو؟",
+  "Soap is now سوب"
+ ],
+ "SUBTITLE_CONT_CMT_WORKINGONIT17": [
+  "^2سوب: ^7أعمل على ذلك. انتهى.",
+  "Soap is now سوب"
+ ],
+ "SUBTITLE_CONT_PRI_AIRSUPPORT181": [
+  "^2النقيب برايس: ^7سوب، ما حال دعمنا الجوي، انتهى؟",
+  "Soap is now سوب"
+ ],
+ "SUBTITLE_CONT_PRI_FOUNDROACH12": [
+  "^2النقيب برايس: ^7مفهوم يا سوب. وجدت روتش. يبدو سليما.",
+  "Soap is now سوب"
+ ],
+ "SUBTITLE_CONT_PRI_INTELWASOFF153": [
+  "^2النقيب برايس: ^7سوب، معلوماتنا خاطئة. عند الروس صواريخ SAM متنقلة.",
+  "Soap is now سوب"
+ ]
+}

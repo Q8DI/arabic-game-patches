@@ -1,0 +1,50 @@
+{
+"ROADKILL_GOT_SNIPED": [
+"السير مع الرتل أكثر أمانا لك.",
+"'أأمن' is a misspelling and awkward"
+],
+"ROADKILL_OBJECTIVE_RIVERBANK": [
+"تخلص من مراقبي العدو.",
+"'أبد' is rare and unclear as imperative"
+],
+"SCRIPT_BREACH_TOO_MANY_ENEMIES": [
+"لا اقتحام. طهر المنطقة من الأعداء",
+"'أخل' means evacuate; clear of enemies is طهر"
+],
+"SCRIPT_CLEARBUILDING": [
+"طهر المبنى الذي فيه الرشاشات.",
+"'أخل' means evacuate; clear building is طهر"
+],
+"SCRIPT_C4_USE": [
+"اضغط^3 [{+actionslot 2}] ^7ل C4.",
+"line lacked the verb 'to use'"
+],
+"SCRIPT_ELIMINATE_THE_FLAK_88": [
+"اقض على أطقم فلاك 88.^3 متبقي &&1^7",
+"'أبد' is rare and unclear as imperative"
+],
+"SCRIPT_ELIMINATE_THE_FLAK_88_DONE": [
+"اقض على أطقم فلاك 88.",
+"'أبد' is rare and unclear as imperative"
+],
+"SCRIPT_EXTRA_LIFE": [
+"حياة زائدة X ",
+"'extra' is إضافية, not جديدة"
+],
+"SCRIPT_HINTSTR_GRENADESFULL": [
+"لا يمكنك حمل قنابل أكثر.",
+"'لا تحمل' reads as an order not to carry"
+],
+"SCRIPT_MISSIONFAIL_HOSTAGEEXECUTED": [
+"فشلت المهمة. تم إعدام رهينة.",
+"unmarked 'أعدم' reads as active; use passive"
+],
+"SCRIPT_MISSIONFAIL_HOSTAGEEXECUTED_USEMULTIDOOR": [
+"فشلت المهمة. تم إعدام رهينة.\nجرب الاقتحام من أبواب متقابلة.",
+"unmarked 'أعدم' reads as active; use passive"
+],
+"SCRIPT_PLATFORM_CHEAT_USETOSLOWMO": [
+"استخدم ^3[{+melee}]^7 للحركة البطيئة.",
+"'البطء' alone is unclear for Slow-Mo"
+]
+}

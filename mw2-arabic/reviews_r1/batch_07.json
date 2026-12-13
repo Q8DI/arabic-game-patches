@@ -1,0 +1,6 @@
+{
+ "MENU_CHARACTER_TEXTURES": ["أنسجة الشخصيات", "Textures plural, matches batch wording"],
+ "MENU_CHEATS_DESC3": ["جرب دمج هذا مع غشين آخرين للألوان لتأثيرات مختلفة.", "Wrong construct/dual in 'غشي الألوان الآخرين'"],
+ "MENU_COMPLETED_CHEAT": ["تم فتح الغش", "Status label read as noun 'unlocking'"],
+ "MENU_COOP_ONLY_CHALLENGE": ["هذه العملية الخاصة تحتاج لاعبين اثنين.", "Unmarked dual reads as plural; add اثنين"]
+}

@@ -1,0 +1,6 @@
+{
+"PMC_OBJECTIVE_KILL_ENEMIES": ["اقض على كل المعادين", "'أبد' is rare and unclear as imperative"],
+"PMC_OBJECTIVE_KILL_ENEMIES_REMAINING": ["اقض على كل المعادين [ متبقي &&1 ]", "'أبد' is rare and unclear as imperative"],
+"PMC_TYPE_ELIMINATION_DESC": ["اقض على كل التهديدات في المرحلة دون حد زمني.", "'أبد' is rare and unclear as imperative"],
+"PMC_PMC_CONTRACT_9_UNLOCK": ["افتحه بإكمال هروب القناص بصعوبة مخضرم.", "Veteran is مخضرم in menu labels, not قدير"]
+}

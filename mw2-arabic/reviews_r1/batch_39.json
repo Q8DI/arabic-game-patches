@@ -1,0 +1,12 @@
+{
+ "XBOXLIVE_DESTROYPARTY": ["حل الفريق؟", "party is a group, not الحفل (celebration)"],
+ "XBOXLIVE_LEAVEPARTY": ["غادر الفريق؟", "party is a group, not الحفل (celebration)"],
+ "XBOXLIVE_LEAVEPARTYANDLOBBY": ["غادر الردهة والفريق؟", "party is a group; same verb form as other leave lines"],
+ "XBOXLIVE_LEAVEPARTYBUTTON": [" غادر الفريق", "party is a group, not الحفل (celebration)"],
+ "XBOXLIVE_PARTYDETAILS": [" تفاصيل الفريق", "party is a group, not الحفل (celebration)"],
+ "XBOXLIVE_PARTYENDED": ["الفريق لم يعد نشطا", "party is a group, not الحفل (celebration)"],
+ "XBOXLIVE_PLAYLISTUSERCOUNT": ["&&1/&&2 لاعب في القوائم", "لاعبين is dual, count is variable"],
+ "XBOXLIVE_TOTALUSERCOUNT": ["&&1 لاعب متصل", "لاعبين is dual, count is variable"],
+ "XBOXLIVE_SELECTBUTTON": ["انقر هنا!", "انقرني is wrong for click me"],
+ "XBOXLIVE_VOICECHATDISABLED": ["دردشة صوتية معطلة.", "correct adjective form; matches chat disabled line"]
+}

@@ -1,0 +1,13 @@
+{
+"SUBTITLE_OILRIG_NS2_TACOMAN124": ["^2غوست: ^7أحسنت يا روتش.", "Shot means gunshot; رمية is a throw"],
+"SUBTITLE_OILRIG_NS3_NICESHOT121": ["^2غوست: ^7انتهى أمر المروحية. إصابة جيدة.", "Idiom 'is history' calqued; shot means hit"],
+"SUBTITLE_OILRIG_NS3_SWITCHING172": ["^2غوست: ^7العدو يستخدم مناظير حرارية... سأحول إلى المنظار الحراري...", "Thermal optics calque; use مناظير"],
+"SUBTITLE_OILRIG_NSL_ALLHOSTSEC191": ["^2النقيب ماكتافيش: ^7إلى المراقبة، تم تأمين كل الرهائن. أكرر، كل الرهائن بأمان. نتجه إلى نقطة الإنزال برافو، حول.", "Addressing Control, not announcing it is Control"],
+"SUBTITLE_OILRIG_NSL_COVERBLOWN101": ["^2النقيب ماكتافيش: ^7إلى المراقبة، هنا هوتيل سيكس. انكشف غطاؤنا.", "Addressing Control, not announcing it is Control"],
+"SUBTITLE_OILRIG_NSL_MOVEUPSTAIRS711": ["^2النقيب ماكتافيش: ^7حسنا، اصعدوا. إلى المراقبة، نتقدم إلى السطح الثاني.", "Addressing Control, not announcing it is Control"],
+"SUBTITLE_OILRIG_NSL_STRONGHOLDSEC93": ["^2النقيب ماكتافيش: ^7إلى المراقبة، رهائن السطح الثاني بأمان.", "Addressing Control, not announcing it is Control"],
+"SUBTITLE_OILRIG_NSL_GETOUTTASIGHT86": ["^2النقيب ماكتافيش: ^7مروحية معادية، اختبئوا.", "Enemy helo: possessive calque; hide, not vanish"],
+"SUBTITLE_OILRIG_NSL_GETTARGET165": ["^2النقيب ماكتافيش: ^7لديهم مناظير حرارية. ابتعدوا عن الدخان.", "Thermal optics calque; use مناظير"],
+"SUBTITLE_OILRIG_NSL_SEETHRUSMOKE163": ["^2النقيب ماكتافيش: ^7إلى كل الفرق: هؤلاء أكثر تجهيزا، يستخدمون مناظير حرارية ليروا عبر الدخان.", "'A step up' meant better equipped, not stronger than us"],
+"SUBTITLE_ROADKILL_CPD_LIGHTEMUP713": ["^2العريف دن: ^7ها هم، أمطروهم بالنار!", "'Light em up' calqued as ignite them"]
+}

@@ -1,0 +1,8 @@
+{
+ "CLIFFHANGER_RUN_OVER": ["تم دهس النقيب ماكتافيش.", "Unmarked passive read as active verb"],
+ "CLIFFHANGER_PRICE_DIED": ["تم إعدام النقيب ماكتافيش.", "Unmarked passive read as active verb"],
+ "CONTINGENCY_OBJ_ENTER_SUB": ["اصعد إلى الغواصة قبل أن تغادر.", "Missing preposition after verb"],
+ "CO_HUNTED_OBJ_REACH_BARN": ["صل إلى البيت الآمن.", "Wrong imperative of reach (hamza form)"],
+ "DCBURNING_MISSIONFAIL_CROWSNEST_SNIPE": ["فشلت المهمة.\nتم تدمير موقع الإخلاء.", "Unmarked passive read as active verb"],
+ "DEADQUOTE_SO_FIND_FRIEND_COOP": ["لا أحد يقاتل وحيدا!\nالعب مع صديق بشاشة منقسمة أو عبر الإنترنت للاعبين اثنين.", "Calque 'أونلاين للاعبين' is not Arabic"]
+}

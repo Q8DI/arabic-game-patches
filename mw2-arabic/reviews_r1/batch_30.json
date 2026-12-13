@@ -1,0 +1,22 @@
+{
+ "SUBTITLE_INV_SIX_GETSEMTEX37": [
+  "^2الرقيب فولي: ^7الفريق، ارموا دخانا على BTR! تحركوا!",
+  "ادخنوا means smoke a cigarette; wrong verb"
+ ],
+ "SUBTITLE_INV_SIX_PURPLEBUILDING68": [
+  "^2الرقيب فولي: ^7أوقفوا النار! أوقفوا النار! رجالنا عند الساعة 1 في المبنى البني الفاتح.",
+  "Check your fire toward friendlies means stop firing"
+ ],
+ "SUBTITLE_INV_SIX_TAKEGUNSHIP186": [
+  "^2الرقيب فولي: ^7الفرقة! دمروا المروحية المقاتلة قبل وصول القافلة! هيا هيا!",
+  "Gunship is helicopter, not مقاتلة (jet)"
+ ],
+ "SUBTITLE_INV_SIX_TAKEPOINT43": [
+  "^2الرقيب فولي: ^7راميريز، تول المقدمة - نتجه يمينا.",
+  "Take point is تول المقدمة, consistent with batch 26"
+ ],
+ "SUBTITLE_INV_SIX_WASTETHATBMPNOW129": [
+  "^2الرقيب فولي: ^7دمروا تلك BTR الآن!",
+  "Plural command for team; أبد odd word"
+ ]
+}

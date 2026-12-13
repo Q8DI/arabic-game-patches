@@ -1,0 +1,15 @@
+{
+ "TRAINER_HINT_HOLDING_SPRINT": ["لا حاجة لإبقاء ^3[{+sprint}]^7 مضغوطا لمواصلة الركض.", "العدو reads as the enemy; sprint is ركض"],
+ "TRAINER_HINT_HOLDING_SPRINT_BREATH": ["لا حاجة لإبقاء ^3[{+breath_sprint}]^7 مضغوطا لمواصلة الركض.", "العدو reads as the enemy; sprint is ركض"],
+ "TRAINER_HINT_SPRINT": ["انقر ^3[{+sprint}]^7 أثناء التقدم للركض.", "العدو reads as the enemy; sprint is ركض"],
+ "TRAINER_HINT_SPRINT_BREATH": ["انقر ^3[{+breath_sprint}]^7 أثناء التقدم للركض.", "العدو reads as the enemy; sprint is ركض"],
+ "TRAINER_HINT_SPRINT_BREATH_PC": ["اضغط ^3[{+breath_sprint}]^7 أثناء التقدم للركض.", "العدو reads as the enemy; sprint is ركض"],
+ "TRAINER_HINT_SPRINT_PC": ["اضغط ^3[{+sprint}]^7 أثناء التقدم للركض.", "العدو reads as the enemy; sprint is ركض"],
+ "TRAINER_TRY_SPRINT_AGAIN": ["عد إلى الدائرة الحمراء\nواركض إلى المخرج.", "sprint is اركض; اعد clashes with أعد"],
+ "TRAINER_SHIP_DIDNT_SPRINT": ["لم تركض.", "لم تعد means you did not return"],
+ "TRAINER_RECOMMENDED_VETERAN": ["مخضرم", "قديم means old, not veteran"],
+ "VIDSUBTITLES_AF_CAVES_VIDEO18": ["^2برايس: ^7وقت مناسب لإجراء... جرد.", "inventory take: wrong word الحساب"],
+ "VIDSUBTITLES_AF_CAVES_VIDEO19": ["^2برايس: ^7أقل تسليحا. أقل عددا. فقدنا عقولنا. في مهمة انتحارية.", "outgunned/outnumbered poor calque"],
+ "VIDSUBTITLES_AF_CHASE_VIDEO120": ["^2برايس: ^7إن عاش ومتنا، تكتب حقيقته -", "typo وملنا should be ومتنا"],
+ "VIDSUBTITLES_AIRPORT_VIDEO1187": ["^2شيبرد: ^7لا يرف له جفن أمام التعذيب أو الاتجار بالبشر أو الإبادة.", "flinch is not shiver"],
+ "VIDSUBTITLES_AIRPORT_VIDEO126": ["^2شيبرد: ^7بقية الفرقة 141 أحضرت ACS، يا ألين.", "ACS is a name, not النظام"]}

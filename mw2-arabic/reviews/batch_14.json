@@ -1,0 +1,5 @@
+{
+"MENU_YOU_ARE_ALL_ALONE_ELIMINATE_EVERYONE_ELSE": ["أنت وحدك. اقض على الباقين.", "'أبد' is rare and unclear as imperative"],
+"MESSAGEBOX_IMPROPER_QUIT_DETECTED": ["اكتشاف خروج غير سليم", "label should state the detection like English"],
+"OILRIG_MISSIONFAIL_ENEMIES_ALERTED_HOSTAGES_KILLED": ["فشلت المهمة. نبهت العدو فتم إعدام الرهائن.", "unmarked 'أعدم' reads as active; use passive"]
+}

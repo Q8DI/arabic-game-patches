@@ -1,0 +1,46 @@
+{
+ "SUBTITLE_DCBURN_MCY_RVWITHSEALS278": [
+  "^2الرقيب فولي: ^7إلى السطح والتقوا بفريق سيلز! تحركوا! تحركوا!",
+  "SEAL read as flood"
+ ],
+ "SUBTITLE_DCBURN_SLL_WITHYOU296": [
+  "^2قائد فريق سيلز: ^7نحن معك يا 2-1. لنفعلها.",
+  "SEAL read as flood"
+ ],
+ "SUBTITLE_DCBURN_MCY_SECCROWSNEST212": [
+  "^2الرقيب فولي: ^7أوفرلورد هنا هنتر 2-1. سيطرنا على برج المراقبة المعادي في الركن الجنوبي الغربي.",
+  "أمنا reads as our mother"
+ ],
+ "SUBTITLE_DCEMP_CML_HIGHGROUND153": [
+  "^2العقيد مارشال: ^7أنت تنظر إلى الموقع المرتفع أيها الرقيب! ما زالت الكهرباء في البيت الأبيض!",
+  "high ground = المرتفع alone is unclear"
+ ],
+ "SUBTITLE_DCEMP_CPD_ARETHEYFRIENDLY125": [
+  "^2العريف دن: ^7هل هم من رجالنا؟",
+  "friendly = our own troops, not allies"
+ ],
+ "SUBTITLE_DCEMP_FLY_SMOKEEM1018": [
+  "^2الرقيب فولي: ^7اقتلوهم.",
+  "smoke em = kill them, not ادخنوهم"
+ ],
+ "SUBTITLE_DCBURN_MCY_HAULINGPASTUS131": [
+  "^2الرقيب فولي: ^7أوفرلورد، هنا 2-1! نغطي الغرب بلا دعم مجاور، ومركبات صديقة من BCT واحد تمر بسرعة جنونية بجانبنا، حول!",
+  "over = حول, not out"
+ ],
+ "SUBTITLE_DCBURN_MCY_MEZZANINE192": [
+  "^2الرقيب فولي: ^7أوفرلورد هنا هنتر 2-1. نتجه إلى الطابق الوسيط. أخبروا LAV من BCT واحد أن توقف النار، حول.",
+  "over = حول, not out"
+ ],
+ "SUBTITLE_DCBURN_MCY_PERMISSION291": [
+  "^2الرقيب فولي: ^7هنا هنتر 2-1! نرى عدة مركبات ومشاة معادية....نطلب إذن الهجوم، حول!",
+  "over = حول, not out"
+ ],
+ "SUBTITLE_DCBURN_MCY_REQAIRSTRIKE121": [
+  "^2الرقيب فولي: ^7أوفرلورد، هنا هنتر 2-1. نطلب غارة جوية، حول!",
+  "over = حول, not out"
+ ],
+ "SUBTITLE_DCBURN_MCY_WHATSEEING_R171": [
+  "^2الرقيب فولي: ^7أوتلو 2-3 هنا 2-1. استفسار - ماذا ترون من موقعكم، حول؟",
+  "over = حول, not out"
+ ]
+}

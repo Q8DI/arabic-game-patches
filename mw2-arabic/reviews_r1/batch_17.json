@@ -1,0 +1,10 @@
+{
+ "SCRIPT_GRENADE_SUICIDE_COMBINED": [
+  "مت وأنت تمسك قنبلة طويلا.\nإمساك ^3[{+frag}]^7 يتيح لك تأخير رمي القنابل الحية.",
+  "Cook off literal calque makes no sense"
+ ],
+ "SCRIPT_GRENADE_SUICIDE_LINE2": [
+  "إمساك ^3[{+frag}]^7 يتيح لك تأخير رمي القنابل الحية.",
+  "Cook off literal calque makes no sense"
+ ]
+}

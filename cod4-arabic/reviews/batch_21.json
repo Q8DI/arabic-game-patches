@@ -1,0 +1,58 @@
+{
+ "SUBTITLE_ICBM_GRG_GETBUSY2422": [
+  "^2الرقيب غريغز: ^7سيحتدم الوضع هنا قريبا...",
+  "busy means heated, not crowded traffic"
+ ],
+ "SUBTITLE_ICBM_HQR_SATELLITESTRACKING76": [
+  "^2القيادة: ^7آه... مفهوم يا برافو ستة، أقمارنا تتعقبهم الآن. أدخل فريقك المنشأة واسترد مركز التحكم بالإطلاق. نعمل على الحصول على رموز الإلغاء من الروس. انتهى.",
+  "retake read as get ready"
+ ],
+ "SUBTITLE_ICBM_PRI_CUTLOOSE328": [
+  "^2النقيب برايس: ^7سوب، فك قيد غريغز. تحرك.",
+  "read as dismantle Griggs"
+ ],
+ "SUBTITLE_ICBM_PRI_GOTTOMOVE82": [
+  "^2النقيب برايس: ^7حقا؟!.... هيا بنا! علينا التحرك!",
+  "ungrammatical calque of you don't say"
+ ],
+ "SUBTITLE_ICBM_PRI_GRABRPG56": [
+  "^2النقيب برايس: ^7خذ الآر بي جي ودمر المدرعة BMP!",
+  "take out vehicle means destroy"
+ ],
+ "SUBTITLE_ICBM_PRI_TAKEOUTBMP510": [
+  "^2النقيب برايس: ^7سوب، دمر المدرعة BMP!",
+  "take out vehicle means destroy"
+ ],
+ "SUBTITLE_ICBM_PRI_YOUKNOWDRILL54": [
+  "^2النقيب برايس: ^7حسنا يا فريق، تعرفون المطلوب.  غريغز، أنت مع سوب. الباقون معي. تحركوا.",
+  "know the drill is not training"
+ ],
+ "SUBTITLE_ICBM_SAS1_RPGSONROOFTOP514": [
+  "^2SAS: ^7آر بي جي معادية على الأسطح!",
+  "avoid X lil-aduw for enemy X"
+ ],
+ "SUBTITLE_ICBM_SAS3_INSIGHT212": [
+  "^2SAS: ^7أرى العدو.",
+  "in sight, not in range"
+ ],
+ "SUBTITLE_ICBM_UK2_NOIDEA112": [
+  "^2غاز: ^7لا أدري سيدي",
+  "no idea calque"
+ ],
+ "SUBTITLE_JEEPRIDE_GAZ_THISISIT134": [
+  "^2غاز: ^7حان الوقت!",
+  "this is it calque"
+ ],
+ "SUBTITLE_JEEPRIDE_GRG_BOUTTOCOLLAPSE122": [
+  "^2الرقيب غريغز: ^7سينهار! اخرج من هناك بسرعة!",
+  "wrong gender for the collapsing bridge"
+ ],
+ "SUBTITLE_JEEPRIDE_HQR_GRIGGSISNTHERE12": [
+  "^2القاعدة: ^7برافو ستة، تأخرت المروحية، الوصول بعد خمس عشرة دقيقة.",
+  "bird means helicopter"
+ ],
+ "SUBTITLE_JEEPRIDE_PRI_GETOFFYOUR71": [
+  "^2غاز: ^7انهض من مكانك وأطلق النار على تلك الشاحنة!",
+  "hamza spelling"
+ ]
+}

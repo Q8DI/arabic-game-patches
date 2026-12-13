@@ -1,0 +1,14 @@
+# Made by the scripts, can be re-made any time
+out/
+backup/
+batches/
+__pycache__/
+*.pyc
+
+# Never commit secrets
+.env
+.env.*
+
+# Windows junk
+Thumbs.db
+desktop.ini

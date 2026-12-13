@@ -1,0 +1,14 @@
+{
+ "SUBTITLE_JEEPRIDE_PRI_TAKEOUTTRUCK73": ["^2غاز: ^7دمروا تلك الشاحنة!", "Take out a truck means destroy."],
+ "SUBTITLE_KILLHOUSE_GAZ_CHANGESSIZE38": ["^2غاز: ^7لاحظ أن حجم المؤشر يتغير أثناء الإطلاق، وهذا يدل على دقتك الحالية إلخ إلخ إلخ...", "Crosshair is not a scope."],
+ "SUBTITLE_KILLHOUSE_GAZ_WALKINPARK53": ["^2غاز: ^7ما دام المؤشر قرب الأهداف يمكنك التقاطها بالتبديل المتكرر بين التصويب بالمنظار وإلغائه. ", "Crosshairs are not the scope."],
+ "SUBTITLE_KILLHOUSE_GAZ_COMETHISWAY63": ["^2غاز: ^7جيد. الآن بدل مجددا.", "'Switch back' was mistranslated."],
+ "SUBTITLE_KILLHOUSE_NWC_FIREINHOLE1021": ["^2الرقيب نيوكاسل: ^7احذر، تفجير!", "Warns of detonation, not an incoming grenade."],
+ "SUBTITLE_KILLHOUSE_NWC_SWITCHAWAY911": ["^2الرقيب نيوكاسل: ^7الآن اترك القاذفة وبدل السلاح.", "Calque of 'switch away'."],
+ "SUBTITLE_KILLHOUSE_PRI_CQBSIM1214": ["^2النقيب برايس: ^7مستحيل... حسنا يا سوب، دورك في محاكاة القتال القريب. الباقون إلى المراقبة. تحركوا!", "'Like hell I will' is a refusal."],
+ "SUBTITLE_KILLHOUSE_MCM_LINEUP112": ["^2ماك: ^7صفا يا سيدات!", "Old imperative was misspelled."],
+ "SUBTITLE_KILLHOUSE_GAZ_AGAIN252": ["^2غاز: ^7أصبها جميعا بأسرع ما تستطيع.", "Targets are not people."],
+ "SUBTITLE_KILLHOUSE_NWC_56AND7910": ["^2الرقيب نيوكاسل: ^7حسنا. الآن أطلق قنبلة في النوافذ خمسة وستة وسبعة.", "Launcher grenade is fired, not thrown."],
+ "SUBTITLE_KILLHOUSE_GAZ_ALLGOODHERE79": ["^2غاز: ^7كل شيء جيد هنا يا سوب. اخرج وراجع الرقيب نيوكاسل.", "'Report to' means go see him."],
+ "SUBTITLE_KILLHOUSE_NWC_REPORTTOMAC1025": ["^2الرقيب نيوكاسل: ^7الآن راجع ماك عند حلبة العقبات.", "'Report to' means go see him."]
+}

@@ -1,0 +1,10 @@
+{
+"MENU_RESET_TO": ["ضبط على", "'صفر إلى' means 'zero to'; wrong sense"],
+"MENU_RESUMEGAME_NOSAVE": ["تابع بلا حفظ", "button imperative, consistent with Resume Game"],
+"MENU_RESUMEGAME_NOSAVE_MP": ["تابع بلا حفظ", "button imperative, consistent with Resume Game"],
+"MENU_SEARCHRESULTCOUNT": ["ألعاب محتملة: &&1", "plural/number agreement fails for variable count"],
+"MENU_SEARCH_AND_DESTROY": ["البحث والتدمير", "mode name is a noun phrase, not imperative"],
+"MENU_SHOTGUNS_CAPS": ["بنادق رش", "plural Arabic term instead of transliteration"],
+"MENU_SHOW_MAX_LIVES": ["عرض حد الأرواح:", "'أقصى حيوات' ungrammatical; lives are أرواح"],
+"MENU_SMOOTH_MOUSE": ["تنعيم الماوس", "option toggle means 'mouse smoothing'"]
+}

@@ -1,0 +1,42 @@
+{
+ "SO_AC130_CO_HUNTED_OBJ_EASY": [
+  "اذهب إلى مكان آمن خلال 3 دقائق و30 ثانية.",
+  "Misspelled imperative; use go to"
+ ],
+ "SO_AC130_CO_HUNTED_OBJ_HARDENED": [
+  "اذهب إلى مكان آمن خلال 5 دقائق.",
+  "Misspelled imperative; use go to"
+ ],
+ "SO_AC130_CO_HUNTED_OBJ_VETERAN": [
+  "اذهب إلى مكان آمن خلال  7 دقائق.",
+  "Misspelled imperative; use go to"
+ ],
+ "SO_CHOPPER_INVASION_OBJ_FINAL": [
+  "اذهب إلى المروحية.",
+  "Misspelled imperative; use go to"
+ ],
+ "SO_CROSSING_SO_BRIDGE_OBJECTIVE": [
+  "اذهب إلى نقطة الإجلاء حيا.",
+  "Misspelled imperative; use go to"
+ ],
+ "SO_DEFENSE_INVASION_KILLS_TURRET": [
+  "ضحايا البرج",
+  "Wrong word sense for kills"
+ ],
+ "SO_DEMO_SO_BRIDGE_DEADQUOTE_HINT2": [
+  "معلومات ميدانية\nينشط الحطام مع كل 5 مركبات تدمرها.",
+  "Wrong verb form and gender for wreckage"
+ ],
+ "SO_DEMO_SO_BRIDGE_INFINITE_AMMO_PERCENT": [
+  "وقت ذخيرة لانهائية",
+  "Adjective must agree with feminine ammo"
+ ],
+ "SO_DEMO_SO_BRIDGE_WRECKAGE_ACTIVE": [
+  "الحطام نشط!",
+  "Wrong verb form for activated"
+ ],
+ "SO_DOWNLOAD_ARCADIA_DEADQUOTE_HINT1": [
+  "معلومات ميدانية\nأبعد الأعداء عن DSM أثناء التحميل!\nإن قاطعوه فعليك إعادته.",
+  "Missing conditional answer particle"
+ ]
+}

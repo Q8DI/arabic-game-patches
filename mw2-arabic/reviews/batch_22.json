@@ -1,0 +1,74 @@
+{
+ "SUBTITLE_AFCHASE_SHP_DANGERCLOSE57": [
+  "^1شيبرد: ^7مصرح بالنار، قريب جدا منا!",
+  "danger close calque"
+ ],
+ "SUBTITLE_AFCHASE_SHP_GOAHEAD153": [
+  "^1شيبرد: ^7هيا، اقتلني. لن يغير ذلك شيئا.",
+  "أنهي is feminine imperative; end it = kill me"
+ ],
+ "SUBTITLE_AFCHASE_SHP_NOTHINGMORE2610": [
+  "^1شيبرد: ^7لا شيء آخر.",
+  "nothing more calque"
+ ],
+ "SUBTITLE_AFCHASE_SHP_OBSERVE110": [
+  "^1شيبرد: ^7كيستريل 3-2، ما زالوا في الكهوف، ثبتوا وواصلوا المراقبة، النسر الذهبي انتهى.",
+  "Gold Eagle name consistent with batch 21"
+ ],
+ "SUBTITLE_AFCHASE_UAV_ANYBOATS16": [
+  "^1مشغل UAV: ^7كل فرق الجسور جهزوا RPG واعترضوا القوارب التي تطارد النسر الذهبي.",
+  "Gold Eagle name consistent with batch 21"
+ ],
+ "SUBTITLE_AFCHASE_SHP_SOLIDCOPY95": [
+  "^1شيبرد: ^7مفهوم تماما! انتظروا!",
+  "standby = wait"
+ ],
+ "SUBTITLE_AFCHASE_SHP_STILLINCAVES19": [
+  "^1شيبرد: ^7كيستريل 3-2، ما زلنا في الكهوف، انتظروا.",
+  "standby = wait"
+ ],
+ "SUBTITLE_AFCHASE_UAV_ETA40SECS17": [
+  "^1مشغل UAV: ^7مروحيات ليتل بيرد قادمة، الوصول خلال أربعين ثانية.",
+  "Little Birds is a helicopter name"
+ ],
+ "SUBTITLE_AIRPORT_MKV_ALLOFRUSSIA294": [
+  "^1ماكاروف: ^7ظن الأمريكي أنه يخدعنا. حين يجدون الجثة...ستطالب روسيا كلها بالحرب.",
+  "cry for war calque"
+ ],
+ "SUBTITLE_AIRPORT_MKV_CHECKFIRE67": [
+  "^1ماكاروف: ^7لا تطلقوا النار!",
+  "check your fire = cease fire"
+ ],
+ "SUBTITLE_AIRPORT_MKV_COPY510": [
+  "^1ماكاروف: ^7علم.",
+  "copy = understood"
+ ],
+ "SUBTITLE_ARCADIA_CPD_CHECKOUTTATS185": [
+  "^2العريف دن: ^7يا رقيب، انظر لهذه الوشوم. ليس جنديا عاديا، هوا؟",
+  "Sarge is a rank, not sir"
+ ],
+ "SUBTITLE_ARCADIA_FLY_INTOARCADIA152": [
+  "^2الرقيب فولي: ^7تجاوزنا حاجز العدو عند النقطة ليما. ندخل أركاديا الآن، حول.",
+  "over = حول, not out"
+ ],
+ "SUBTITLE_ARCADIA_FLY_LOOKINGFOR172": [
+  "^2الرقيب فولي: ^7استفسار - عن ماذا نبحث بالضبط، حول؟",
+  "over = حول, not out"
+ ],
+ "SUBTITLE_ARCADIA_HQR_NEWORDERS153": [
+  "^2أوفرلورد: ^7مفهوم. لدي أوامر جديدة لكم من القيادة العليا، حول.",
+  "over = حول, not out"
+ ],
+ "SUBTITLE_ARCADIA_FLY_NOTRIGHT183": [
+  "^2الرقيب فولي: ^7شيء غير طبيعي هنا...افحصوا غرفة الأمان - تحركوا!",
+  "literary ثمة خطب in radio talk"
+ ],
+ "SUBTITLE_AFCHASE_SHP_DIGTWOGRAVES152": [
+  "^1شيبرد: ^7تعرف ما يقال عن الانتقام...فاستعد لحفر قبرين...",
+  "imperative did not follow the meaning"
+ ],
+ "SUBTITLE_AFCHASE_SHP_EXTRASTEP156": [
+  "^1شيبرد: ^7...لكنك لم تقدر على تلك الخطوة...",
+  "could never take that step"
+ ]
+}

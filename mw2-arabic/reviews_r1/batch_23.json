@@ -1,0 +1,18 @@
+{
+"SUBTITLE_ARCADIA_STR_TARGDESTROYED41": ["^2مدفعي سترايكر: ^7بادجر واحد إلى هنتر 2، تم تدمير الهدف.", "Report needs noun phrase, not bare past verb"],
+"SUBTITLE_BYARD_PRI_FOUDNTRANSPORT81": ["^2النقيب برايس: ^7سوب! وجدت مركبة! واصل غربا! سأقابلك في الطريق!", "Soap is now سوب"],
+"SUBTITLE_BYARD_PRI_GETINJEEP91": ["^2النقيب برايس: ^7سوب! اصعد إلى الجيب!", "Soap spelling; missing preposition إلى"],
+"SUBTITLE_BYARD_PRI_GETTOPLANE71": ["^2النقيب برايس: ^7سوب! أسرع! يجب أن نصل إلى طائرة نيكولاي! واصل غربا!", "Soap spelling; missing preposition إلى"],
+"SUBTITLE_BYARD_PRI_GETTRANSPORT21": ["^2النقيب برايس: ^7سوب! سأحضر مركبة! اتجه غربا نحو المدرج!", "Soap spelling"],
+"SUBTITLE_BYARD_PRI_HEADNORTH22": ["^2النقيب برايس: ^7سوب! لا تعلق هناك! واصل غربا نحو منطقة المدرج!", "Soap spelling"],
+"SUBTITLE_BYARD_PRI_LANDTHEPLANE62": ["^2النقيب برايس: ^7نيكولاي! اصمت واهبط بالطائرة اللعينة! نحن قادمون!", "Wrong verb form هبط (should be command اهبط)"],
+"SUBTITLE_BYARD_PRI_MUCHTIME72": ["^2النقيب برايس: ^7سوب! الوقت ضيق! نيكولاي لن ينتظرنا! أسرع!", "Soap spelling"],
+"SUBTITLE_BYARD_PRI_RADIOTRAFFIC31": ["^2النقيب برايس: ^7سوب، دع رجال ماكاروف وشيبرد يقتلون بعضهم قدر الإمكان.", "Soap spelling"],
+"SUBTITLE_BYARD_PRI_TAKEWHEEL123": ["^2النقيب برايس: ^7سوب! روك سقط! خذ المقود!", "Soap spelling"],
+"SUBTITLE_BYARD_PRI_WEARELEAVING92": ["^2النقيب برايس: ^7سوب! سنغادر! اصعد إلى الجيب!", "Soap spelling; missing preposition إلى"],
+"SUBTITLE_BYARD_PRI_WIPEOUTUS11": ["^2النقيب برايس: ^7سوب! شيبرد يحاول إبادتنا مع ماكاروف! إلى نقطة التجمع برافو غربا! لا تثق بأحد!", "Soap spelling"],
+"SUBTITLE_CLIFF_HP1_STATUS259": ["^2طيار المروحية: ^7برافو سيكس، وقودنا يقارب النفاد. ما وضعكم، انتهى؟", "Bingo fuel means nearly out of fuel"],
+"SUBTITLE_CLIFF_PRI_DOEVERYTHING45": ["^2النقيب ماكتافيش: ^7يبدو أن علي فعل كل شيء؟", "Wrong sense: have to do everything, not will do"],
+"SUBTITLE_CLIFF_PRI_HUGTHEWALL231": ["^2النقيب ماكتافيش: ^7ابق قريبا والتصق بالجدار! نحتمي بالميج ونعبر الأسفلت نحو الجنوب الشرقي!", "Wrong verb/preposition: التصق بالجدار"],
+"SUBTITLE_CLIFF_PRI_IVEGOTHIM93": ["^2النقيب ماكتافيش: ^7رصدته.", "I've got him means have him in sights, not captured"]
+}
