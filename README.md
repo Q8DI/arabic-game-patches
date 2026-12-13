@@ -87,6 +87,10 @@ A batch is done when it says `0 problem(s)`. Pull requests with better wording a
 
 `arabize-any/arabize_any.py` is a text helper for any game: `extract` the text, translate it, `check` for broken codes, then `build` it in `visual` mode (joined and reversed, for games with no Arabic support) or `logical` mode (plain Arabic, for engines that already do right-to-left). Getting the text in and out of a game is different for each game.
 
+## License
+
+The code and the translations in this repo are under the [MIT License](LICENSE). The license covers only this repo's own work. It gives no rights to the games or their content, which belong to their owners.
+
 ## Legal
 
 This is a fan project. It is not made by, or connected to, Activision, Infinity Ward, Treyarch, Rockstar Games or Take-Two Interactive. All game names and trademarks belong to their owners. This repo does not include or share any game.
